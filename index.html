@@ -292,6 +292,38 @@ body.intro-on .nav .brand img{opacity:0}
 @keyframes blink{0%,60%{opacity:1}61%,100%{opacity:.15}}
 .blink{animation:blink 1.4s steps(1) infinite}
 @media(prefers-reduced-motion:reduce){.blink,#scene .pulse,#scene .tw,#map .ring,#map.go .dot{animation:none}html{scroll-behavior:auto}}
+/* Réalisations */
+.real{background:var(--panel)}
+.rhead{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+.rfilt{display:flex;flex-wrap:wrap;gap:8px}
+.rfilt button{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.rfilt button:hover{border-color:var(--or-ink)}
+.rfilt button.on{background:var(--co);border-color:var(--co);color:#fff}
+.gal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,220px);grid-auto-flow:dense;gap:12px}
+.gal .w{grid-column:span 2}.gal .t{grid-row:span 2}
+.gal .it[hidden]{display:none}
+.gal button{all:unset;box-sizing:border-box;display:block;position:relative;width:100%;height:100%;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#0d1530}
+.gal button.v{cursor:pointer}
+.gal button:focus-visible{outline:3px solid var(--or-ink);outline-offset:3px}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.gal button:hover img{transform:scale(1.04)}
+.gal .cap{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(2,14,45,.86));color:#fff;font-size:15px;line-height:1.3;font-weight:600}
+.gal .cap b{display:block;font:700 11.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a9c2ff;margin-bottom:3px}
+.gal .play{position:absolute;left:50%;top:44%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .2s}
+.gal .play::after{content:"";position:absolute;left:25px;top:19px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #032b79}
+.gal button:hover .play{transform:scale(1.08)}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,34vw,220px);gap:8px}.gal .cap{font-size:13.5px;padding:22px 10px 9px}.gal .play{width:50px;height:50px;margin:-25px 0 0 -25px}.gal .play::after{left:20px;top:15px;border-width:10px 0 10px 16px}}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;overflow:hidden;color:#fff}
+.lb::backdrop{background:rgba(3,10,30,.93)}
+.lb[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.lbm{display:flex;align-items:center;justify-content:center;max-width:min(92vw,1300px)}
+.lbm img,.lbm video{max-width:100%;max-height:calc(100dvh - 130px);border-radius:10px;display:block;background:#000}
+.lbc{font:600 17px Barlow,sans-serif;text-align:center;padding:0 70px;max-width:900px}
+.lbx,.lbn{position:fixed;border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:50%;width:52px;height:52px;font-size:34px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.lbx:hover,.lbn:hover{background:rgba(255,255,255,.28)}
+.lbx{top:14px;right:14px}.lbn{top:50%;margin-top:-26px}.lbp{left:14px}.lbnx{right:14px}
+@media(max-width:600px){.lbn{top:auto;bottom:14px;margin:0}.lbc{padding:0 16px 70px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.gal img,.gal .play{transition:none}}
 </style>
 </head>
 <body>
@@ -314,7 +346,7 @@ body.intro-on .nav .brand img{opacity:0}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/logo.png" alt="OHM Systèmes, accueil" width="760" height="318"></a>
-    <nav aria-label="Navigation principale" id="mainNav"><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#rdv">Rendez-vous</a><a href="#faq">FAQ</a><a href="#zone">Zone</a></nav>
+    <nav aria-label="Navigation principale" id="mainNav"><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#methode">Méthode</a><a href="#rdv">Rendez-vous</a><a href="#faq">FAQ</a><a href="#zone">Zone</a></nav>
     <a class="ntel" href="tel:+33695145098">06 95 14 50 98</a>
     <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><span></span><span></span><span></span></button>
     <a class="btn b-or" href="#rdv">Prendre rendez-vous</a>
@@ -340,6 +372,35 @@ body.intro-on .nav .brand img{opacity:0}
     <div class="panel"><div class="rail" id="svcGrid"></div></div>
   </div>
 </section>
+
+<section class="band real" id="realisations" aria-labelledby="h-real">
+  <div class="wrap">
+    <div class="rhead"><div><h2 id="h-real">Nos réalisations</h2><p class="lead">Des chantiers récents de Mathieu, photographiés sur place : portails, tableaux électriques, alarmes, caméras et réseau.</p></div>
+    <div class="rfilt" role="group" aria-label="Filtrer les réalisations"><button type="button" class="on" data-f="all" aria-pressed="true">Tout</button><button type="button" data-f="auto" aria-pressed="false">Automatismes</button><button type="button" data-f="elec" aria-pressed="false">Électricité</button><button type="button" data-f="secu" aria-pressed="false">Sécurité</button><button type="button" data-f="reseau" aria-pressed="false">Réseau</button></div></div>
+    <ul class="gal" id="gal">
+      <li class="it w t" data-tag="auto"><button type="button" data-video="img/real/video-portail-pro.mp4" data-poster="img/real/video-portail-pro.webp" data-cap="Portail coulissant motorisé sur un site professionnel" aria-label="Agrandir : Portail coulissant motorisé sur un site professionnel"><img src="img/real/video-portail-pro.webp" alt="Portail coulissant motorisé sur un site professionnel (vidéo)" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="cap"><b>Automatismes · vidéo</b>Portail coulissant motorisé sur un site professionnel</span></button></li>
+      <li class="it t" data-tag="auto"><button type="button" data-src="img/real/portail-coulissant.webp" data-cap="Portail coulissant motorisé chez un particulier" aria-label="Agrandir : Portail coulissant motorisé chez un particulier"><img src="img/real/portail-coulissant-m.webp" alt="Portail coulissant motorisé chez un particulier" loading="lazy" decoding="async"><span class="cap"><b>Automatismes</b>Portail coulissant motorisé chez un particulier</span></button></li>
+      <li class="it t" data-tag="auto"><button type="button" data-video="img/real/video-portail-telecommande.mp4" data-poster="img/real/video-portail-telecommande.webp" data-cap="Ouverture du portail à la télécommande" aria-label="Agrandir : Ouverture du portail à la télécommande"><img src="img/real/video-portail-telecommande.webp" alt="Ouverture du portail à la télécommande (vidéo)" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="cap"><b>Automatismes · vidéo</b>Ouverture du portail à la télécommande</span></button></li>
+      <li class="it w" data-tag="reseau"><button type="button" data-src="img/real/baie-reseau.webp" data-cap="Baie réseau : brassage, switch et Wi-Fi" aria-label="Agrandir : Baie réseau : brassage, switch et Wi-Fi"><img src="img/real/baie-reseau-m.webp" alt="Baie réseau : brassage, switch et Wi-Fi" loading="lazy" decoding="async"><span class="cap"><b>Réseau</b>Baie réseau : brassage, switch et Wi-Fi</span></button></li>
+      <li class="it t" data-tag="elec"><button type="button" data-src="img/real/tableau-alarme.webp" data-cap="Tableau électrique et centrale d’alarme" aria-label="Agrandir : Tableau électrique et centrale d’alarme"><img src="img/real/tableau-alarme-m.webp" alt="Tableau électrique et centrale d’alarme" loading="lazy" decoding="async"><span class="cap"><b>Électricité</b>Tableau électrique et centrale d’alarme</span></button></li>
+      <li class="it t" data-tag="elec"><button type="button" data-src="img/real/tableau-cablage.webp" data-cap="Câblage d’un tableau électrique" aria-label="Agrandir : Câblage d’un tableau électrique"><img src="img/real/tableau-cablage-m.webp" alt="Câblage d’un tableau électrique" loading="lazy" decoding="async"><span class="cap"><b>Électricité</b>Câblage d’un tableau électrique</span></button></li>
+      <li class="it w" data-tag="auto"><button type="button" data-src="img/real/moteur-volet.webp" data-cap="Dépannage d’un moteur de volet roulant" aria-label="Agrandir : Dépannage d’un moteur de volet roulant"><img src="img/real/moteur-volet-m.webp" alt="Dépannage d’un moteur de volet roulant" loading="lazy" decoding="async"><span class="cap"><b>Automatismes</b>Dépannage d’un moteur de volet roulant</span></button></li>
+      <li class="it t" data-tag="reseau"><button type="button" data-video="img/real/video-baie.mp4" data-poster="img/real/video-baie.webp" data-cap="Coffret réseau et alimentation secourue" aria-label="Agrandir : Coffret réseau et alimentation secourue"><img src="img/real/video-baie.webp" alt="Coffret réseau et alimentation secourue (vidéo)" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span><span class="cap"><b>Réseau · vidéo</b>Coffret réseau et alimentation secourue</span></button></li>
+      <li class="it t" data-tag="secu"><button type="button" data-src="img/real/camera-dome.webp" data-cap="Caméra dôme sous avancée de toit" aria-label="Agrandir : Caméra dôme sous avancée de toit"><img src="img/real/camera-dome-m.webp" alt="Caméra dôme sous avancée de toit" loading="lazy" decoding="async"><span class="cap"><b>Sécurité</b>Caméra dôme sous avancée de toit</span></button></li>
+      <li class="it t" data-tag="secu"><button type="button" data-src="img/real/detecteur-exterieur.webp" data-cap="Détecteur de mouvement extérieur" aria-label="Agrandir : Détecteur de mouvement extérieur"><img src="img/real/detecteur-exterieur-m.webp" alt="Détecteur de mouvement extérieur" loading="lazy" decoding="async"><span class="cap"><b>Sécurité</b>Détecteur de mouvement extérieur</span></button></li>
+      <li class="it t" data-tag="auto"><button type="button" data-src="img/real/porte-garage.webp" data-cap="Motorisation de porte de garage" aria-label="Agrandir : Motorisation de porte de garage"><img src="img/real/porte-garage-m.webp" alt="Motorisation de porte de garage" loading="lazy" decoding="async"><span class="cap"><b>Automatismes</b>Motorisation de porte de garage</span></button></li>
+      <li class="it w" data-tag="secu"><button type="button" data-src="img/real/detecteur-camera.webp" data-cap="Détecteur de mouvement avec caméra" aria-label="Agrandir : Détecteur de mouvement avec caméra"><img src="img/real/detecteur-camera-m.webp" alt="Détecteur de mouvement avec caméra" loading="lazy" decoding="async"><span class="cap"><b>Sécurité</b>Détecteur de mouvement avec caméra</span></button></li>
+      <li class="it w" data-tag="secu"><button type="button" data-src="img/real/detecteur-interieur.webp" data-cap="Détecteur de mouvement intérieur" aria-label="Agrandir : Détecteur de mouvement intérieur"><img src="img/real/detecteur-interieur-m.webp" alt="Détecteur de mouvement intérieur" loading="lazy" decoding="async"><span class="cap"><b>Sécurité</b>Détecteur de mouvement intérieur</span></button></li>
+    </ul>
+  </div>
+</section>
+<dialog class="lb" id="lb" aria-label="Réalisation agrandie">
+  <div class="lbm" id="lbm"></div>
+  <p class="lbc" id="lbc"></p>
+  <button type="button" class="lbx" id="lbx" aria-label="Fermer">&times;</button>
+  <button type="button" class="lbn lbp" id="lbp" aria-label="Précédente">&#8249;</button>
+  <button type="button" class="lbn lbnx" id="lbn" aria-label="Suivante">&#8250;</button>
+</dialog>
 
 <section class="band steps" id="methode" aria-labelledby="h-met">
   <div class="wrap">
@@ -434,7 +495,7 @@ body.intro-on .nav .brand img{opacity:0}
       <img class="flogo" src="img/logo-complet-blanc.png" alt="OHM Systèmes, automatismes, équipements électriques et communicants, installation et dépannage" width="900" height="542">
     </div>
     <div><p><b>E.I. Mathieu Vivenot</b></p><p>21 chemin entre deux villes<br>55400 Foameix-Ornel</p><p><a href="tel:+33695145098">06 95 14 50 98</a><br><a href="mailto:ohmsystemes@gmail.com">ohmsystemes@gmail.com</a></p><p class="small">SIRET 891 563 231 00028<br>TVA FR65891563231</p></div>
-    <div style="display:grid;gap:2px"><a href="#services">Services</a><a href="#methode">Comment ça se passe</a><a href="#faq">Questions fréquentes</a><a href="#rdv">Prendre rendez-vous</a></div>
+    <div style="display:grid;gap:2px"><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#methode">Comment ça se passe</a><a href="#faq">Questions fréquentes</a><a href="#rdv">Prendre rendez-vous</a></div>
     <div><button type="button" id="replay">Revoir l'intro</button></div>
   </div>
   <div class="wrap legal">
@@ -626,10 +687,26 @@ box.addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(b)goR
 if('IntersectionObserver' in window){
   const links=[...document.querySelectorAll('.nav nav a')];
   const io3=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
-  ['accueil','services','methode','rdv','faq','zone'].forEach(id=>io3.observe($('#'+id)));
+  ['accueil','services','realisations','methode','rdv','faq','zone'].forEach(id=>io3.observe($('#'+id)));
 }
 {const bg=$('#burger'),nv=$('#mainNav');bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});nv.addEventListener('click',e=>{if(e.target.closest('a')){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}})}
 const today=new Date();$('#fDate').min=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+/* Réalisations : filtres + visionneuse */
+{const gal=$('#gal'),lb=$('#lb'),lbm=$('#lbm'),lbc=$('#lbc');let cur=-1;
+const vis=()=>[...gal.querySelectorAll('.it:not([hidden]) button')];
+document.querySelectorAll('.rfilt button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;document.querySelectorAll('.rfilt button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});gal.querySelectorAll('.it').forEach(li=>li.hidden=!(f==='all'||li.dataset.tag===f))}));
+gal.querySelectorAll('[data-video]').forEach(b=>b.classList.add('v'));
+function show(i){const L=vis();if(!L.length)return;cur=(i+L.length)%L.length;const b=L[cur];lbm.innerHTML='';
+if(b.dataset.video){const v=document.createElement('video');v.src=b.dataset.video;v.poster=b.dataset.poster;v.controls=true;v.playsInline=true;v.autoplay=true;v.preload='metadata';lbm.append(v)}
+else{const im=new Image();im.src=b.dataset.src;im.alt=b.dataset.cap;lbm.append(im)}
+lbc.textContent=b.dataset.cap}
+function openLb(i){show(i);if(typeof lb.showModal==='function'){if(!lb.open)lb.showModal()}else lb.setAttribute('open','')}
+function closeLb(){lbm.innerHTML='';if(lb.open&&typeof lb.close==='function')lb.close();else lb.removeAttribute('open')}
+gal.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openLb(vis().indexOf(b))});
+$('#lbx').addEventListener('click',closeLb);$('#lbp').addEventListener('click',()=>show(cur-1));$('#lbn').addEventListener('click',()=>show(cur+1));
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});lb.addEventListener('close',()=>{lbm.innerHTML=''});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1)});
+let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));sx=null})}
 }
 </script>
 </body>

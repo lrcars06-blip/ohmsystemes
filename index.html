@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OHM Systèmes</title>
+<meta name="claude:search" content="Site vitrine d'un électricien artisan de la Meuse : dépannage, installation électrique, motorisation de portails et volets, alarme, vidéosurveillance et interphonie. Une intro cinématique trace le logo Ω, une maison illustrée de nuit s'allume et ses équipements mènent à la demande de rendez-vous. Services en modules de tableau électrique, FAQ, carte de la Meuse et formulaire de rendez-vous qui prépare un email.">
+<meta name="description" content="OHM Systèmes, Mathieu Vivenot : électricité, automatismes, alarme, vidéosurveillance et interphonie. Installation et dépannage dans la Meuse, autour de Foameix-Ornel et d'Étain. 06 95 14 50 98.">
+<meta property="og:title" content="OHM Systèmes, électricien dans la Meuse">
+<meta property="og:description" content="Automatismes, équipements électriques et communicants. Installation et dépannage, Foameix-Ornel (55).">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"OHM Systèmes","founder":"Mathieu Vivenot","telephone":"+33695145098","email":"ohmsystemes@gmail.com","address":{"@type":"PostalAddress","streetAddress":"21 chemin entre deux villes","postalCode":"55400","addressLocality":"Foameix-Ornel","addressCountry":"FR"},"areaServed":"Meuse","taxID":"89156323100028","vatID":"FR65891563231"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion : site d'artisan, direct, sérieux, chaleureux
+   IDEA le tableau électrique : un courant qui trace le Ω, des modules qu'on enclenche, des bornes orange
+   PICTURE intro où le courant dessine le logo ; maison illustrée de nuit avec portail motorisé, caméra, alarme
+   COLOUR blanc, bleu cobalt (fil de neutre) en grands aplats, orange phase pour l'accent
+   TYPE Montserrat (comme le logo) + Barlow
+   LAYOUT hero cobalt plein écran avec scène à droite ; phone : titre, scène, boutons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0f1c);--ink:light-dark(#0d1226,#eef1ff);--mute:light-dark(#4d5566,#a7b0c4);--panel:light-dark(#f3f5f9,#111a2e);--line:light-dark(#dde2ec,#1c2740);--co:#032b79;--co2:#021f5e;--co-ink:light-dark(#0a3fae,#8fb0ff);--or:#0b4fd6;--or-ink:light-dark(#0b4fd6,#8fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Barlow,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--co-ink)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin-top:14px}
+.nw{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid transparent;font:600 17px Barlow,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip input:focus-visible+span{outline:3px solid var(--or);outline-offset:2px}
+.b-or{background:var(--or);color:#fff}.b-or:hover{background:#082e80}
+.hero .b-or,.zband .b-or,.done .b-or,.urg .b-or{background:#fff;color:#031d56}.hero .b-or:hover,.zband .b-or:hover,.done .b-or:hover{background:#dfe8ff}
+.b-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}.b-ghost:hover{background:rgba(255,255,255,.12)}
+.b-line{border-color:var(--line);color:var(--ink);background:var(--bg)}.b-line:hover{border-color:var(--co-ink)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,#fff 95%,transparent);backdrop-filter:blur(8px);color:#111318;box-shadow:0 1px 0 rgba(3,43,121,.12)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-right:auto}
+.brand img{height:58px;width:auto;display:block}
+.flogo{width:240px;height:auto;display:block}
+.wm{display:flex;flex-direction:column;line-height:.9}
+.wm b{font:800 25px Montserrat,sans-serif;letter-spacing:.02em}
+.wm span{font:600 11.5px Barlow,sans-serif;letter-spacing:.32em;opacity:.85}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{color:#111318;text-decoration:none;font-weight:500;opacity:.9;padding:10px 0}
+.nav nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.nav .btn{min-height:42px;padding:0 16px;font-size:16px}
+.ntel{font:700 16px Montserrat,sans-serif;color:#032b79;text-decoration:none;white-space:nowrap;padding:10px 0}
+.ntel:hover{text-decoration:underline}
+.burger{display:none;width:44px;height:44px;border:0;background:none;padding:10px;cursor:pointer;flex-direction:column;justify-content:space-between}
+.burger span{display:block;height:2.5px;border-radius:2px;background:#032b79;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media(max-width:1060px){.ntel{display:none}}
+@media(max-width:860px){.nav nav{display:none;order:9;width:100%;flex-direction:column;gap:0;padding:4px 0 10px}.nav nav.open{display:flex}.nav nav a{padding:12px 0;border-top:1px solid #e6eaf2;font-size:17px}.burger{display:flex}.brand img{height:42px}.nav .btn{padding:0 14px;font-size:15px}}
+@media(max-width:420px){.nav .btn{display:none}}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(#021c55,#0a3d9e 90%);color:#fff;overflow:hidden;min-height:min(86svh,700px);display:flex;align-items:flex-start;padding-bottom:40px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40px;background:#0c2864}
+.hero .scene{position:absolute;top:0;left:40%;width:60%;height:calc(100% - 40px)}
+.hero .txt{position:relative;z-index:1;max-width:min(40%,600px);flex:none;padding:clamp(40px,6vw,88px) 24px 32px max(5vw,16px)}
+.hero h1{font-size:clamp(34px,4.6vw,58px);font-weight:800}
+.hero p{font-size:19px;margin-top:18px;opacity:.92;max-width:44ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .who{margin-top:26px;font-size:15px;opacity:.85}
+@media(max-width:820px){.hero{flex-direction:column;min-height:0}.hero .txt{max-width:none;padding-right:16px;padding-bottom:8px}.hero .scene{position:relative;left:0;width:100%;height:260px;display:block;order:2}}
+
+/* services : tableau électrique */
+.sband{background:#091c43;color:#eef1ff}
+.sband .lead{color:#b9c3ff}
+.sband h2{color:#fff}
+.panel{margin-top:36px;padding:clamp(12px,2vw,22px);border-radius:24px;background-color:light-dark(#e9ecf6,#131d33);background-image:radial-gradient(circle at 14px 14px,#aab2d0 3px,transparent 4px),radial-gradient(circle at calc(100% - 14px) 14px,#aab2d0 3px,transparent 4px),radial-gradient(circle at 14px calc(100% - 14px),#aab2d0 3px,transparent 4px),radial-gradient(circle at calc(100% - 14px) calc(100% - 14px),#aab2d0 3px,transparent 4px);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mod{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;transition:border-color .25s,transform .25s}
+.mod:hover,.mod:focus-within{border-color:var(--or);transform:translateY(-3px)}
+.mod .top{display:flex;align-items:center;gap:14px}
+.brk{position:relative;flex:none;width:38px;height:58px;border-radius:8px;background:light-dark(#dfe3f1,#1a253f);box-shadow:inset 0 0 0 1px light-dark(#c7cde4,#253557)}
+.brk::before{content:"";position:absolute;left:9px;right:9px;top:6px;height:6px;border-radius:2px;background:light-dark(#b8bfd8,#2a3a5c);transition:background .3s .15s}
+.lev{position:absolute;left:8px;right:8px;bottom:6px;height:24px;border-radius:6px;background:#1b2340;transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .2s}
+.mod.on .lev,.mod:hover .lev,.mod:focus-within .lev{transform:translateY(-14px);background:var(--or)}
+.mod.on .brk::before,.mod:hover .brk::before{background:#36e07a}
+.mod .ic{width:44px;height:44px;border-radius:12px;background:var(--panel);display:grid;place-items:center;color:var(--co-ink);flex:none}
+.mod .ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mod h3{font-size:19px}
+.mod p{color:var(--mute)}
+.mod ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15.5px}
+.mod li{display:flex;gap:10px}
+.mod li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--or);margin-top:9px}
+.mod button{margin-top:auto;align-self:flex-start;min-height:44px;background:none;border:0;padding:6px 0 0;color:var(--or-ink);font:600 16px Barlow,sans-serif;cursor:pointer}
+.mod button:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:960px){.rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.rail{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.lev,.mod{transition:none}}
+
+/* points cliquables de la scène */
+.spots{position:absolute;inset:0;pointer-events:none;z-index:2}
+.spot{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.spot[hidden]{display:none}
+.spot i{position:relative;width:16px;height:16px;border-radius:50%;background:#4d8dff;box-shadow:0 0 0 3px #fff}
+.spot i::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid #fff;animation:sp 2s ease-out infinite}
+.spot span{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#0d1226;font:600 14px Barlow,sans-serif;padding:4px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(5,10,60,.35);transition:transform .2s}
+.spot:hover span,.spot:focus-visible span{transform:translateX(-50%) translateY(-3px);background:var(--or);color:#fff}
+.spot:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:50%}
+@keyframes sp{0%{transform:scale(1);opacity:1}100%{transform:scale(2.6);opacity:0}}
+@media(max-width:820px){.spots{display:none}}
+@media(prefers-reduced-motion:reduce){.spot i::after{animation:none}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.faq details{border-top:2px solid var(--line)}
+.faq details:last-child{border-bottom:2px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:10px 0;font:700 17.5px/1.3 Montserrat,sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--panel);color:var(--co-ink);font:600 22px Barlow,sans-serif;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--or);color:#fff}
+.faq details p{padding:0 0 18px;color:var(--mute);max-width:64ch}
+.faq details p b{color:var(--ink)}
+@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr)}}
+.nav nav a.act{opacity:1;text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:3px;text-underline-offset:6px}
+/* steps */
+.steps{background:var(--bg)}
+.route{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
+.route::before{content:"";position:absolute;left:12px;right:12px;top:11px;height:4px;background:var(--co);border-radius:2px}
+.route li{position:relative;padding-top:42px}
+.route li::before{content:"";position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--or);box-shadow:0 0 0 5px var(--bg)}
+.route p{color:var(--mute);margin-top:8px}
+@media(max-width:700px){.route{grid-template-columns:minmax(0,1fr)}.route::before{left:11px;right:auto;top:12px;bottom:12px;width:4px;height:auto}.route li{padding:0 0 0 46px}}
+
+/* formulaire */
+.form{display:flex;flex-direction:column;gap:22px}
+.fset{border:0;padding:0;margin:0}
+.fset legend,.lab{font-weight:600;margin-bottom:10px;padding:0}
+.fgrp{grid-column:1/-1;font:700 18px Montserrat,sans-serif;margin:10px 0 -4px;padding-top:18px;border-top:2px solid var(--line)}
+.fgrp:first-child{border-top:0;padding-top:0;margin-top:0}
+.rdv form{background:var(--bg);border-radius:20px;padding:clamp(18px,3vw,32px);box-shadow:0 0 0 2px var(--line)}
+.chip input[type=checkbox]:checked+span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or);margin-right:8px}
+.next{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.next li{display:flex;gap:12px}
+.next li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--or);margin-top:8px}
+.urg{background:var(--co);color:#fff;border-radius:14px;padding:16px 18px}
+.urg a{color:#fff;font:800 28px Montserrat,sans-serif;text-decoration:none;white-space:nowrap}
+.card{position:sticky;top:88px}
+@media(max-width:860px){.card{position:static}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;cursor:pointer;background:var(--bg);font-weight:500}
+.chip span:hover{border-color:var(--co-ink)}
+.chip input:checked+span{background:var(--co);border-color:var(--co);color:#fff}
+.chk{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--co)}
+
+/* rdv */
+.rdv{background:var(--panel)}
+.rdv-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:34px;align-items:start}
+.rdv form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld.full{grid-column:1/-1}
+.fld label{font-weight:600}
+.fld input,.fld select,.fld textarea{font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:11px 12px;min-height:48px}
+.fld textarea{min-height:150px;resize:vertical}
+.fld .err{color:var(--or-ink);font-size:14px;min-height:0}
+.req{color:var(--or-ink)}
+.card{background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.card .person{display:flex;gap:14px;align-items:center}
+.card .av{width:58px;height:58px;border-radius:50%;background:var(--co);color:#fff;display:grid;place-items:center;font:800 24px Montserrat,sans-serif;flex:none}
+.card dl{margin:0;display:grid;gap:10px}
+.card dt{font-size:14px;color:var(--mute)}
+.card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.done[hidden]{display:none}
+.done{grid-column:1/-1;background:var(--co);color:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.done pre{white-space:pre-wrap;background:rgba(0,0,0,.18);border-radius:10px;padding:12px;font:14px/1.5 Barlow,sans-serif;margin:0;max-height:220px;overflow:auto}
+.done .row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:860px){.rdv-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rdv form{grid-template-columns:minmax(0,1fr)}}
+
+/* zone : carte de la Meuse */
+.zband{background:#081739;color:#eef1ff}
+.zband .lead{color:#b9c3ff}
+.zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.zone ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.zone li{display:flex;gap:12px}
+.zone li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--or);margin-top:7px}
+.zone .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:#b9c3ff}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:10px;height:10px;border-radius:50%;background:#ffd466;display:block}
+.legend i.o{background:#4d8dff;box-shadow:0 0 0 4px rgba(47,107,255,.35)}
+.mapbox{position:relative;width:100%;max-width:560px;justify-self:center;aspect-ratio:356/430}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+#map .dot{fill:#ffd466}
+#map.go .dot{animation:on .9s ease-out both;animation-delay:var(--d)}
+#map .ring{fill:none;stroke:#4d8dff;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ring 2.6s ease-out infinite}
+#map .ring.b{animation-delay:1.3s}
+#map text{font-family:Barlow,sans-serif;paint-order:stroke;stroke-linejoin:round}
+@keyframes on{0%{opacity:0;transform:scale(2.5)}}
+#map .dot{transform-box:fill-box;transform-origin:center}
+@keyframes ring{0%{transform:scale(.4);opacity:1}100%{transform:scale(4);opacity:0}}
+@media(max-width:820px){.zone{grid-template-columns:minmax(0,1fr)}}
+footer{background:#02143a;color:#dfe4ff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-start}
+footer a{color:#fff}
+footer .small{font-size:14px;opacity:.8;margin-top:8px}
+footer .legal{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;color:#b8c3dc}
+footer .legal summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+footer .legal p{margin-top:10px;max-width:90ch}
+footer button{background:none;border:0;color:#fff;text-decoration:underline;font:15px Barlow,sans-serif;cursor:pointer;padding:10px 0}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;display:none;overflow:hidden;cursor:pointer}
+#intro.on{display:block}
+#intro .ibg,#intro .ipow,#intro .igrid,#intro .flash{position:absolute;inset:0;pointer-events:none}
+#intro .ibg{background:#03061a}
+#intro .ipow{background:radial-gradient(ellipse at 50% 42%,#0245d4 0%,#0e3078 45%,#05112c 100%);opacity:0}
+#intro .igrid{background:repeating-linear-gradient(90deg,rgba(140,165,255,.08) 0 1px,transparent 1px 56px),repeating-linear-gradient(0deg,rgba(140,165,255,.08) 0 1px,transparent 1px 56px);opacity:0}
+#intro.go .ipow{animation:power .6s linear 1.75s forwards}
+#intro.go .igrid{animation:power .6s linear 1.8s forwards}
+#intro svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#intro .tr path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100 100;stroke-dashoffset:100}
+#intro .tr .g{stroke:#024dee;stroke-width:14;opacity:.35}
+#intro .tr .c{stroke:#fff;stroke-width:3.5}
+#intro.go .tr path{animation:draw 1.1s linear forwards;animation-delay:var(--t)}
+#intro.go .tr{animation:dim .8s ease 2.6s forwards}
+#intro .sp{opacity:0}
+#intro.go .sp{animation:spk 1.15s linear forwards;animation-delay:var(--t)}
+#intro .om path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100 100;stroke-dashoffset:100}
+#intro .om .g{stroke:#8fa6ff;stroke-width:46;opacity:.3}
+#intro .om .c{stroke:#fff;stroke-width:24}
+#intro.go .om path{animation:draw .55s cubic-bezier(.5,0,.3,1) 1.7s forwards}
+#intro.go .om .g{animation:draw .55s cubic-bezier(.5,0,.3,1) 1.7s forwards,dim 1s ease 2.4s forwards}
+#intro .tile{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.3) rotate(-12deg)}
+#intro.go .tile{animation:tile .8s cubic-bezier(.2,.9,.25,1.2) 2.3s forwards}
+#intro .term{fill:#4d8dff;transform-box:fill-box;transform-origin:center;transform:scale(0)}
+#intro.go .term{animation:pop .45s cubic-bezier(.3,1.8,.5,1) 1.62s forwards}
+#intro .shock{fill:none;stroke:#cfd9ff;stroke-width:3;opacity:0;transform-box:fill-box;transform-origin:center}
+#intro.go .shock{animation:shock 1.1s cubic-bezier(.1,.6,.3,1) 2.6s}
+#intro.go .shock.b{animation-delay:2.78s}
+#intro .flash{background:radial-gradient(circle at 50% 42%,#fff,rgba(255,255,255,0) 60%);opacity:0}
+#intro.go .flash{animation:flash .6s ease-out 1.7s}
+#intro .lt{opacity:0}
+#intro.go .lt{animation:neon .5s steps(1) forwards;animation-delay:var(--t)}
+#intro .tag{opacity:0;transform:translateY(16px)}
+#intro .lg{clip-path:inset(0 100% 0 0)}
+#intro.go .lg{animation:rev 1s cubic-bezier(.6,0,.3,1) 1.75s forwards}
+#intro .scan{opacity:0}
+#intro.go .scan{animation:scan 1s cubic-bezier(.6,0,.3,1) 1.75s}
+@keyframes rev{to{clip-path:inset(0 0 0 0)}}
+@keyframes scan{0%{opacity:1;transform:translateX(0)}90%{opacity:1}100%{opacity:0;transform:translateX(560px)}}
+#intro.go .tag{animation:rise .7s cubic-bezier(.2,.8,.2,1) 3.6s forwards}
+#intro.fly .ibg,#intro.fly .ipow,#intro.fly .igrid,#intro.fly .tr,#intro.fly .words,#intro.fly .tag,#intro.fly .scan{transition:opacity .55s ease;opacity:0!important;animation:none}
+#intro.fly svg{transition:transform .75s cubic-bezier(.65,0,.2,1)}
+#intro.out{animation:out .45s ease-in forwards}
+#intro .skip{position:absolute;right:max(16px,3vw);bottom:max(16px,3vh);z-index:2;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.45);background:rgba(0,0,0,.2);color:#fff;font:600 15px Barlow,sans-serif;cursor:pointer}
+#intro.fly .skip{opacity:0}
+body.intro-on .nav .brand img{opacity:0}
+.nav .brand img{transition:opacity .4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes dim{to{opacity:.12}}
+@keyframes spk{0%{opacity:0}6%{opacity:1}92%{opacity:1}100%{opacity:0}}
+@keyframes power{0%{opacity:0}15%{opacity:.85}30%{opacity:.2}45%{opacity:.95}60%{opacity:.5}100%{opacity:1}}
+@keyframes tile{to{opacity:1;transform:none}}
+@keyframes pop{to{transform:scale(1)}}
+@keyframes shock{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(3.2)}}
+@keyframes flash{0%{opacity:0}18%{opacity:.95}100%{opacity:0}}
+@keyframes neon{0%{opacity:.9}15%{opacity:.1}30%{opacity:1}45%{opacity:.3}60%,100%{opacity:1}}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+/* scène */
+#scene .lit{opacity:0;transition:opacity .2s}
+#scene.on .lit{opacity:1;animation:flick .5s steps(1);animation-delay:var(--d);transition-delay:var(--d)}
+#scene .cone{opacity:0;transition:opacity 1s 1.5s}
+#scene.on .cone{opacity:1}
+#scene .pulse{stroke-dasharray:3 22;animation:flow 1.1s linear infinite}
+#scene .tw{animation:tw 3s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes flick{0%{opacity:.3}30%{opacity:1}50%{opacity:.4}70%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-25}}
+@keyframes tw{50%{opacity:.1}}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:.15}}
+.blink{animation:blink 1.4s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){.blink,#scene .pulse,#scene .tw,#map .ring,#map.go .dot{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Introduction OHM Systèmes">
+  <div class="ibg"></div><div class="ipow"></div><div class="igrid"></div>
+  <svg id="isvg" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <circle class="shock" cx="500" cy="187" r="150"/><circle class="shock b" cx="500" cy="187" r="150"/>
+    <g id="traces"></g>
+    <image id="iLogo" class="lg" href="img/logo-blanc.png" x="220" y="70" width="560" height="234"/>
+    <rect class="scan" x="216" y="56" width="4" height="262" fill="#e3ecff"/><rect class="scan" x="208" y="56" width="20" height="262" fill="#8fb0ff" opacity=".18"/>
+    <text id="wm1" x="500" y="378" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="30" letter-spacing="0.5" opacity="0">AUTOMATISMES, ÉQUIPEMENTS</text>
+    <text id="wm2" x="500" y="422" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="30" letter-spacing="0.5" opacity="0">ÉLECTRIQUES ET COMMUNICANTS</text>
+    <g class="words" id="words" fill="#cfdcff" font-family="Montserrat, sans-serif" font-weight="800" font-size="30" letter-spacing="0.5"></g>
+    <text class="tag" x="500" y="470" text-anchor="middle" fill="#fff" font-family="Barlow, sans-serif" font-weight="600" font-size="22" letter-spacing="3">INSTALLATION ET DÉPANNAGE · FOAMEIX-ORNEL (55)</text>
+  </svg>
+  <div class="flash"></div>
+  <button class="skip" type="button" id="skip">Passer l'intro</button>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="OHM Systèmes, accueil" width="760" height="318"></a>
+    <nav aria-label="Navigation principale" id="mainNav"><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#rdv">Rendez-vous</a><a href="#faq">FAQ</a><a href="#zone">Zone</a></nav>
+    <a class="ntel" href="tel:+33695145098">06 95 14 50 98</a>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a class="btn b-or" href="#rdv">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="accueil" aria-labelledby="h1">
+  <div class="spots" id="spots"></div>
+  <svg class="scene" id="scene" viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"></svg>
+  <div class="txt">
+    <h1 id="h1">Électricité, automatismes et sécurité dans la Meuse</h1>
+    <p>Installation et dépannage pour les particuliers et les professionnels, autour de Foameix-Ornel et d'Étain.</p>
+    <div class="cta"><a class="btn b-or" href="#rdv">Prendre rendez-vous</a><a class="btn b-ghost" href="tel:+33695145098">Appeler le <span class="nw">06 95 14 50 98</span></a></div>
+    <p class="who">Un seul interlocuteur, du premier appel à la mise en service : Mathieu Vivenot.</p>
+  </div>
+</section>
+
+<section class="band sband" id="services" aria-labelledby="h-svc">
+  <div class="wrap">
+    <h2 id="h-svc">Six métiers, un seul tableau</h2>
+    <p class="lead">Le même technicien tire vos câbles, motorise le portail et branche l'alarme dessus. Tout se tient, et vous n'avez qu'un numéro à appeler.</p>
+    <div class="panel"><div class="rail" id="svcGrid"></div></div>
+  </div>
+</section>
+
+<section class="band steps" id="methode" aria-labelledby="h-met">
+  <div class="wrap">
+    <h2 id="h-met">Comment ça se passe</h2>
+    <ol class="route">
+      <li><h3>Vous demandez un rendez-vous</h3><p>Par le formulaire ci-dessous ou par téléphone, en disant en deux mots ce dont vous avez besoin.</p></li>
+      <li><h3>Mathieu passe chez vous</h3><p>Il regarde votre installation, écoute ce que vous voulez et vous conseille sur place.</p></li>
+      <li><h3>Devis sur place, puis travaux</h3><p>Le prix est établi sur ce qu'il a vu, pas sur une estimation à distance. L'installation est faite, testée et expliquée avant le départ.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band rdv" id="rdv" aria-labelledby="h-rdv">
+  <div class="wrap">
+    <h2 id="h-rdv">Demander un rendez-vous</h2>
+    <p class="lead">Mathieu préfère voir votre installation avant de chiffrer : c'est la seule façon de donner un prix juste. Dites-lui ce dont vous avez besoin, il vous rappelle pour fixer la visite.</p>
+    <div class="rdv-grid">
+      <form id="rdvForm" novalidate>
+        <h3 class="fgrp">Votre besoin</h3>
+        <fieldset class="fset fld full"><legend>Pour quoi ? <span style="font-weight:400;color:var(--mute)">(plusieurs choix possibles)</span></legend><div class="chips" id="needChips"></div></fieldset>
+        <fieldset class="fset fld"><legend>C'est pour</legend><div class="chips" id="whoChips"></div></fieldset>
+        <fieldset class="fset fld"><legend>Quand ?</legend><div class="chips" id="urgChips"></div></fieldset>
+        <h3 class="fgrp">Vos coordonnées</h3>
+        <div class="fld"><label for="fNom">Nom et prénom <span class="req">*</span></label><input id="fNom" name="nom" autocomplete="name" required><span class="err" id="eNom"></span></div>
+        <div class="fld"><label for="fTel">Téléphone <span class="req">*</span></label><input id="fTel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="eTel"></span></div>
+        <div class="fld"><label for="fMail">Email</label><input id="fMail" name="mail" type="email" autocomplete="email"></div>
+        <div class="fld"><label for="fVille">Commune <span class="req">*</span></label><input id="fVille" name="ville" autocomplete="address-level2" required><span class="err" id="eVille"></span></div>
+        <h3 class="fgrp">Votre disponibilité</h3>
+        <div class="fld"><label for="fDate">À partir du</label><input id="fDate" name="date" type="date"></div>
+        <div class="fld"><label for="fCren">Créneau préféré</label><select id="fCren" name="cren"><option>Peu importe</option><option>Matin</option><option>Après-midi</option><option>Fin de journée</option></select></div>
+        <div class="fld full"><label for="fMsg">Quelques mots sur votre projet <span style="font-weight:400;color:var(--mute)">(facultatif)</span></label><textarea id="fMsg" name="msg" placeholder="Exemple : portail de 4 m, déjà alimenté en électricité. Disponible plutôt le samedi."></textarea></div>
+        <div class="fld full"><button class="btn b-or" type="submit">Préparer ma demande de rendez-vous</button><p style="font-size:13.5px;color:var(--mute)">Vos coordonnées servent uniquement à vous recontacter pour ce rendez-vous.</p></div>
+        <div class="done" id="done" hidden>
+          <h3>Votre demande est prête</h3>
+          <p>Envoyez-la par email à Mathieu, ou appelez-le directement. Rien n'est envoyé tant que vous ne validez pas l'email.</p>
+          <pre id="doneTxt"></pre>
+          <div class="row"><a class="btn b-or" id="mailBtn" href="#">Ouvrir l'email</a><button class="btn b-ghost" type="button" id="copyBtn">Copier la demande</button><a class="btn b-ghost" href="tel:+33695145098">06 95 14 50 98</a></div>
+          <p class="note" style="font-size:14px;opacity:.85">Si l'email ne s'ouvre pas, copiez la demande et envoyez-la à ohmsystemes@gmail.com.</p>
+        </div>
+      </form>
+      <aside class="card">
+        <div class="person"><div class="av" aria-hidden="true">MV</div><div><h3>Mathieu Vivenot</h3><p style="color:var(--mute)">Fondateur d'OHM Systèmes</p></div></div>
+        <dl>
+          <div><dt>Téléphone</dt><dd><a href="tel:+33695145098">06 95 14 50 98</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:ohmsystemes@gmail.com">ohmsystemes@gmail.com</a></dd></div>
+          <div><dt>Adresse</dt><dd>21 chemin entre deux villes<br>55400 Foameix-Ornel</dd></div>
+        </dl>
+        <a class="btn b-line" href="tel:+33695145098">Appeler maintenant</a>
+        <h3 style="font-size:21px;margin-top:6px">Après votre demande</h3>
+        <ul class="next"><li>Mathieu vous rappelle pour convenir d'un créneau.</li><li>Il passe voir votre installation et en parle avec vous.</li><li>Vous recevez un devis établi sur place, sans engagement de votre part.</li></ul>
+        <div class="urg"><p style="font-size:15px;opacity:.9">Panne en cours ? Appelez directement :</p><a href="tel:+33695145098">06 95 14 50 98</a></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions fréquentes</h2><p class="lead">Les réponses aux questions qu'on pose le plus souvent avant d'appeler.</p></div>
+    <div>
+      <details open><summary>Pourquoi pas de prix en ligne ?</summary><p>Parce que chaque installation est différente : état du tableau, longueur de câble, accès au portail, nombre d'ouvertures à protéger. Un prix donné à distance serait soit trop haut, soit trop bas. Mathieu préfère <b>se déplacer, voir, puis chiffrer</b> : le devis correspond à ce qui sera vraiment fait.</p></details>
+      <details><summary>Pourquoi une TVA à 10 % ?</summary><p>Les travaux d'amélioration, de transformation ou d'entretien dans un logement achevé depuis plus de 2 ans bénéficient d'une <b>TVA à 10 %</b> au lieu de 20 %, sur simple attestation signée au moment du devis. Les logements neufs et les locaux professionnels restent à 20 %.</p></details>
+      <details><summary>Plus de courant du tout : que vérifier avant d'appeler ?</summary><p>Regardez d'abord si vos voisins sont aussi privés de courant : dans ce cas, la panne vient du réseau et il faut appeler <b>le dépannage Enedis de la Meuse, au 09 726 750 55</b>. Sinon, vérifiez le disjoncteur général puis les interrupteurs différentiels du tableau. Si l'un d'eux saute dès que vous le remontez, débranchez les appareils du circuit concerné et appelez OHM Systèmes.</p></details>
+      <details><summary>Travaillez-vous pour les professionnels ?</summary><p>Oui. Commerces, ateliers et bureaux : mise aux normes, éclairage, contrôle d'accès par badge, vidéosurveillance des locaux.</p></details>
+      <details><summary>Peut-on relier l'alarme, les caméras et le portail ?</summary><p>C'est l'intérêt d'avoir un seul installateur : les équipements sont choisis pour fonctionner ensemble, et vous les pilotez depuis le même téléphone. Dites-le lors du rendez-vous pour que le devis en tienne compte.</p></details>
+      <details><summary>Jusqu'où intervenez-vous ?</summary><p>OHM Systèmes est basée à Foameix-Ornel, près d'Étain, et intervient dans la Meuse. Pour savoir si votre commune est couverte, un appel au <b>06 95 14 50 98</b> suffit.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band zband" id="zone" aria-labelledby="h-zone">
+  <div class="wrap zone">
+    <div>
+      <h2 id="h-zone">Une entreprise d'ici, dans la Meuse</h2>
+      <p class="lead">OHM Systèmes est installée à Foameix-Ornel, à deux pas d'Étain. Elle travaille pour les particuliers et les professionnels du 55.</p>
+      <ul>
+        <li>Particuliers : dépannage, rénovation, confort et sécurité de la maison.</li>
+        <li>Professionnels : commerces, ateliers, bureaux, contrôle d'accès et vidéosurveillance.</li>
+        <li>Vous ne savez pas si votre commune est couverte ? Un appel suffit pour vérifier.</li>
+      </ul>
+      <div class="cta"><a class="btn b-or" href="tel:+33695145098">Appeler le <span class="nw">06 95 14 50 98</span></a><a class="btn b-ghost" href="#rdv">Demander un rendez-vous</a></div>
+      <div class="legend"><span><i class="o"></i>OHM Systèmes, Foameix-Ornel</span><span><i></i>Les 501 communes de la Meuse</span></div>
+    </div>
+    <div class="mapbox"><svg id="map" viewBox="-50 -6 356 430" role="img" aria-label="Carte du département de la Meuse avec ses 501 communes et OHM Systèmes situé à Foameix-Ornel, au nord-est, près d'Étain"></svg></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <img class="flogo" src="img/logo-complet-blanc.png" alt="OHM Systèmes, automatismes, équipements électriques et communicants, installation et dépannage" width="900" height="542">
+    </div>
+    <div><p><b>E.I. Mathieu Vivenot</b></p><p>21 chemin entre deux villes<br>55400 Foameix-Ornel</p><p><a href="tel:+33695145098">06 95 14 50 98</a><br><a href="mailto:ohmsystemes@gmail.com">ohmsystemes@gmail.com</a></p><p class="small">SIRET 891 563 231 00028<br>TVA FR65891563231</p></div>
+    <div style="display:grid;gap:2px"><a href="#services">Services</a><a href="#methode">Comment ça se passe</a><a href="#faq">Questions fréquentes</a><a href="#rdv">Prendre rendez-vous</a></div>
+    <div><button type="button" id="replay">Revoir l'intro</button></div>
+  </div>
+  <div class="wrap legal">
+    <details><summary>Mentions légales et données personnelles</summary>
+      <p><b>Éditeur :</b> E.I. Mathieu Vivenot (OHM Systèmes), entreprise individuelle, 21 chemin entre deux villes, 55400 Foameix-Ornel. SIRET 891 563 231 00028, TVA intracommunautaire FR65891563231. Téléphone 06 95 14 50 98, ohmsystemes@gmail.com. Directeur de la publication : Mathieu Vivenot.</p>
+      <p><b>Hébergement :</b> Vercel Inc., vercel.com.</p>
+      <p><b>Données personnelles :</b> les informations saisies dans le formulaire de rendez-vous servent uniquement à vous recontacter au sujet de votre demande. Elles ne sont ni revendues ni utilisées à des fins publicitaires. Vous pouvez demander leur consultation ou leur suppression en écrivant à ohmsystemes@gmail.com. Ce site ne dépose aucun cookie de suivi.</p>
+    </details>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- carte : données (contours geo.api / IGN via france-geojson) ---------- */
+const MAP={"dep":"M27.8 136.7L30.0 135.4L31.3 132.7L38.0 129.4L37.4 127.9L43.6 124.7L45.3 125.8L49.0 124.7L48.5 121.1L50.7 119.6L49.7 117.9L46.6 117.9L46.2 117.2L47.2 116.9L45.7 113.9L43.5 112.9L46.2 111.1L44.0 107.6L43.7 104.6L45.4 103.4L49.9 97.4L49.5 95.1L51.2 93.1L53.7 93.9L55.8 93.2L56.2 93.8L59.6 91.1L59.1 89.0L60.2 87.3L56.3 84.4L56.8 83.3L54.4 83.0L57.5 81.7L58.7 79.3L60.8 79.2L62.5 77.9L62.7 76.9L60.4 75.6L60.7 73.8L59.4 70.8L59.4 69.6L60.3 69.7L61.2 68.7L60.9 66.4L61.7 65.4L60.5 64.2L58.3 64.7L55.7 61.3L55.9 56.8L54.0 56.1L52.4 52.8L50.8 51.5L51.2 49.3L54.9 48.6L56.3 45.1L57.2 44.9L57.4 43.4L59.2 41.5L59.4 39.7L57.2 40.4L56.8 37.2L58.2 35.6L58.5 33.0L61.1 33.8L62.1 32.1L61.6 31.3L61.1 31.7L62.0 29.4L61.5 27.9L60.3 27.2L62.3 22.0L68.7 22.3L70.1 24.0L70.5 26.8L71.9 28.5L72.6 31.5L77.2 29.2L80.0 30.1L82.4 27.7L88.1 29.3L87.9 31.6L92.0 33.7L93.8 38.2L95.0 37.2L96.7 37.4L98.6 34.5L104.2 32.5L103.5 31.4L105.3 30.0L105.6 27.7L107.9 25.9L110.3 21.1L112.6 23.1L115.8 21.6L116.8 22.1L118.3 21.6L118.9 18.0L121.6 13.9L123.4 16.2L125.3 16.7L126.9 19.5L129.0 20.7L131.0 29.2L135.0 30.2L132.9 34.3L131.7 34.8L136.7 39.1L137.1 43.3L132.9 45.9L134.3 47.6L136.8 48.9L136.8 52.0L140.5 53.5L138.5 57.3L136.3 57.5L137.7 57.9L136.6 61.0L137.6 62.9L136.8 63.6L138.0 64.3L135.9 66.6L137.0 68.0L141.5 68.5L140.2 69.7L139.4 72.1L139.9 73.5L138.1 75.2L139.9 75.9L141.5 75.1L142.0 76.9L144.7 76.1L145.9 77.1L144.7 77.9L143.6 81.5L139.1 82.8L138.4 80.6L135.1 82.6L134.6 82.1L132.9 82.7L133.0 83.2L136.8 85.5L139.0 85.0L138.6 87.6L140.0 89.7L143.0 86.9L143.8 84.1L142.9 82.7L144.1 81.2L145.3 82.1L150.3 81.6L155.6 77.8L158.6 77.5L159.0 76.4L160.9 76.9L161.9 78.2L165.1 76.3L166.5 77.5L168.5 75.7L169.0 77.3L168.7 74.2L172.7 71.9L173.1 73.2L175.2 73.2L175.8 74.9L181.2 77.1L182.6 79.4L184.7 78.7L185.5 84.4L183.8 86.0L187.3 87.8L188.2 89.1L188.3 91.6L189.9 93.5L188.8 95.0L189.2 95.8L191.0 95.2L191.5 96.2L193.2 96.6L194.8 98.8L194.5 103.5L190.7 106.4L191.5 109.3L192.7 109.3L192.9 112.2L193.6 113.1L194.4 112.5L195.0 113.3L196.6 113.2L199.9 111.0L201.2 115.2L200.4 117.9L200.9 119.3L200.0 120.1L199.5 123.1L197.6 122.8L196.6 124.5L191.7 126.4L191.4 127.8L193.0 130.2L191.0 133.2L195.1 138.9L194.8 139.8L192.6 140.5L190.6 143.4L192.2 147.9L191.4 148.8L191.8 150.0L193.2 150.4L199.2 148.1L200.5 149.4L198.3 155.3L198.2 157.8L196.9 159.2L196.0 162.4L197.1 163.6L199.3 163.9L198.4 167.2L201.7 168.3L197.8 170.0L198.2 171.9L196.5 173.0L198.5 177.0L200.5 178.9L201.9 179.2L203.2 177.9L202.9 177.2L204.3 176.8L211.3 177.3L212.4 178.2L211.2 180.1L212.1 182.3L211.6 182.7L213.4 184.2L210.4 186.4L208.8 192.4L209.2 193.6L212.1 192.3L212.8 192.2L212.9 193.1L215.4 191.9L214.8 193.8L215.4 195.5L217.8 199.0L219.2 199.5L218.4 201.0L214.2 202.7L213.6 205.3L212.0 206.7L212.1 208.9L210.9 210.5L213.7 211.2L211.2 212.7L210.9 214.3L207.9 217.8L211.5 219.7L212.0 220.7L215.0 221.1L214.6 223.1L218.3 226.5L217.7 228.8L215.4 228.8L215.1 231.0L214.0 231.4L211.3 231.8L207.8 230.4L205.3 233.0L205.0 235.0L203.4 234.5L202.8 235.3L204.3 236.2L203.2 237.4L200.5 238.3L198.2 238.1L196.6 239.9L196.6 240.7L198.7 241.3L198.6 242.6L200.6 246.5L205.8 249.9L204.9 252.6L200.2 254.4L201.1 256.1L201.0 258.2L202.9 260.1L202.1 261.3L204.0 267.4L203.5 270.0L202.0 270.7L202.6 273.0L201.1 276.4L198.6 277.9L199.8 279.8L203.1 278.1L202.7 281.1L200.9 281.0L194.3 287.4L193.8 290.3L196.2 291.0L195.4 293.1L194.8 292.5L193.4 294.4L192.0 293.1L189.5 295.8L192.0 298.1L190.6 299.5L195.7 304.0L196.3 304.8L195.4 305.3L198.2 305.5L197.7 307.5L200.2 309.8L198.8 311.5L196.6 317.6L196.1 319.4L196.9 320.9L195.6 325.4L196.7 326.0L197.1 328.2L199.4 332.2L198.9 335.6L200.3 336.4L201.8 335.9L206.2 333.1L208.4 334.4L207.3 338.2L205.6 340.1L200.1 339.9L199.9 339.4L197.6 340.4L196.0 343.2L190.6 345.2L189.8 346.1L189.3 349.8L189.9 354.9L192.8 357.6L196.3 358.0L202.7 361.5L202.3 363.2L200.6 363.3L199.5 367.1L200.3 375.9L198.3 377.4L196.9 382.3L195.4 383.1L194.7 385.7L190.6 387.6L185.5 386.6L184.6 385.4L182.4 384.9L182.4 384.1L177.1 383.8L177.0 384.9L174.3 383.7L173.3 384.7L176.6 388.1L175.6 389.5L171.8 390.5L169.2 393.4L170.0 398.6L168.7 396.6L168.5 394.0L164.0 393.3L161.1 394.5L160.4 396.8L158.5 396.4L158.6 394.3L157.0 393.7L154.8 394.2L153.2 396.0L147.6 397.1L146.1 401.7L147.0 403.6L145.2 404.2L143.4 402.1L140.4 402.0L136.6 398.9L135.5 399.9L133.7 399.7L132.5 399.0L131.1 395.7L130.0 396.7L124.9 392.6L123.6 389.6L124.2 386.0L122.4 383.2L119.0 384.1L116.1 382.2L114.0 382.0L111.7 380.0L111.3 377.8L107.8 373.8L107.6 371.7L105.3 372.1L102.9 369.6L100.9 372.1L99.4 371.4L98.8 369.8L95.6 370.4L93.9 368.3L88.9 366.5L86.3 364.4L85.2 366.2L83.1 365.5L81.9 363.1L82.3 362.3L79.5 362.6L79.9 359.7L74.8 356.6L73.6 353.8L69.2 355.3L65.1 350.1L64.7 348.3L63.1 347.3L63.5 343.8L58.4 344.8L55.1 343.7L53.2 343.8L51.7 339.0L50.8 338.4L50.2 332.0L49.2 331.7L45.1 338.1L43.8 338.6L39.8 338.9L37.2 336.2L37.0 335.4L37.9 334.8L37.4 334.2L38.2 333.8L37.7 333.4L39.5 331.6L37.0 327.5L36.6 323.6L40.5 320.5L39.7 316.6L35.7 315.2L36.2 312.3L38.0 312.4L39.5 310.5L37.6 307.1L38.5 306.5L40.7 308.0L41.5 307.1L40.6 304.4L39.1 303.8L40.2 300.7L39.4 298.7L40.1 296.8L36.1 296.6L34.2 295.4L32.3 291.5L30.7 291.2L29.0 288.4L27.6 287.9L24.4 283.3L25.0 282.2L24.0 280.6L21.4 280.9L21.5 280.2L19.6 279.6L15.9 279.1L14.5 277.6L16.3 275.0L14.6 272.4L20.1 266.5L24.8 264.1L24.9 262.3L22.9 261.7L23.4 259.8L22.2 259.7L21.5 258.3L22.3 257.2L19.4 255.6L21.0 252.9L22.2 248.3L19.6 246.1L20.9 243.7L24.1 241.5L23.9 240.6L24.9 239.8L24.6 238.4L27.7 235.6L29.5 237.2L31.1 236.0L31.8 236.5L35.5 235.2L38.2 233.2L41.1 233.5L41.1 230.8L42.7 230.4L42.9 229.0L44.7 228.0L45.0 224.7L46.5 221.7L46.1 220.7L45.5 221.1L44.1 219.8L41.8 220.5L41.6 219.2L39.8 220.1L39.1 218.5L36.8 218.3L38.6 217.4L39.1 215.5L42.0 214.5L45.5 215.3L44.8 211.3L46.4 209.8L45.9 207.5L46.6 207.0L45.7 207.0L45.9 205.5L40.3 201.9L30.8 206.3L38.9 196.0L38.3 195.5L39.4 193.9L37.4 184.7L37.4 178.8L32.1 169.0L30.6 162.9L28.0 156.9L25.4 153.4L29.7 149.6L33.6 148.6L36.8 145.4L33.5 142.5L32.0 137.0L27.8 136.7Z","nb":{"08":"M-124.4 -96.2L-108.4 -100.1L-102.3 -97.6L-99.6 -94.3L-92.9 -95.1L-90.8 -92.9L-85.1 -92.7L-79.1 -89.7L-71.7 -93.0L-62.9 -93.8L-58.9 -99.9L-54.2 -100.2L-50.4 -104.5L-39.6 -105.7L-32.6 -108.8L-26.8 -108.4L-28.7 -118.6L-25.5 -127.2L-29.6 -131.3L-25.0 -140.7L-14.6 -145.9L-15.3 -149.4L-13.6 -149.1L-12.3 -153.9L-3.0 -159.2L0.5 -164.2L2.6 -159.4L12.4 -159.3L13.0 -155.5L16.3 -154.4L10.0 -148.2L11.0 -138.2L6.5 -142.6L3.7 -139.9L5.6 -137.3L3.8 -131.5L-0.1 -131.1L4.5 -122.8L-0.1 -118.2L-0.2 -108.3L-3.4 -104.2L-5.7 -104.1L-6.4 -99.1L-6.2 -96.4L5.7 -93.4L14.8 -80.5L12.2 -79.0L14.3 -77.1L12.2 -75.7L9.1 -67.0L6.6 -66.2L8.0 -58.7L10.0 -58.8L10.3 -52.7L12.1 -51.5L6.7 -43.1L18.2 -40.5L23.5 -41.0L29.1 -45.8L37.9 -45.1L41.0 -38.8L51.2 -34.5L51.5 -32.9L58.0 -33.5L63.3 -25.3L64.8 -16.9L68.6 -15.9L71.7 -18.4L73.4 -10.6L81.6 -11.7L84.4 -8.9L87.2 -10.0L89.6 -8.4L95.5 -11.4L108.5 1.7L102.8 9.7L104.6 15.9L110.3 13.9L111.8 9.3L121.6 13.9L118.3 21.6L112.6 23.1L110.3 21.1L103.5 31.4L104.2 32.5L93.8 38.2L92.0 33.7L87.9 31.6L88.1 29.3L82.4 27.7L80.0 30.1L77.2 29.2L72.6 31.5L68.7 22.3L62.3 22.0L60.3 27.2L62.1 32.1L61.1 33.8L58.5 33.0L56.8 37.2L57.2 40.4L59.4 39.7L59.2 41.5L54.9 48.6L51.2 49.3L50.8 51.5L55.9 56.8L55.7 61.3L58.3 64.7L61.7 65.4L59.4 70.8L60.5 75.8L62.7 76.9L54.4 83.0L60.2 87.3L59.6 91.1L56.2 93.8L51.2 93.1L49.9 97.4L43.7 104.6L46.2 111.1L43.5 112.9L45.7 113.9L46.6 117.9L50.7 119.6L48.5 121.1L49.0 124.7L43.6 124.7L37.4 127.9L38.0 129.4L31.3 132.7L27.8 136.7L21.5 131.8L24.2 129.4L20.5 129.1L22.0 127.1L15.4 129.8L12.2 128.4L13.4 130.4L8.9 135.7L9.8 140.0L2.3 137.8L2.1 134.7L-0.6 135.2L-1.0 132.5L-6.2 135.3L-9.9 134.0L-16.1 135.2L-19.7 131.3L-24.6 132.2L-24.6 130.7L-27.8 130.0L-31.7 135.3L-39.4 138.3L-42.7 136.1L-44.9 126.2L-48.3 124.9L-48.8 122.5L-46.5 119.5L-51.7 117.4L-56.5 118.1L-64.4 122.7L-71.3 122.5L-79.0 125.2L-80.6 122.7L-84.2 122.6L-85.5 120.2L-89.8 118.8L-94.2 108.6L-100.9 111.8L-100.4 109.1L-102.3 107.9L-108.5 107.7L-112.8 100.4L-111.5 99.3L-115.1 99.7L-119.0 95.8L-121.2 89.7L-128.5 87.9L-131.1 89.2L-133.2 83.7L-163.6 82.2L-165.8 71.6L-163.1 68.6L-159.4 69.5L-164.8 61.8L-165.2 48.9L-161.6 49.0L-160.6 44.4L-157.7 45.8L-157.7 38.3L-163.5 37.1L-157.6 28.7L-161.2 27.1L-161.5 22.1L-159.7 21.2L-163.8 19.5L-168.6 12.5L-165.8 12.0L-165.1 7.0L-159.2 7.3L-152.8 10.2L-149.3 8.7L-146.9 -5.8L-142.3 -5.9L-143.2 -9.2L-134.6 -12.6L-133.2 -18.1L-124.7 -22.8L-125.1 -28.0L-120.9 -31.4L-122.3 -34.6L-125.3 -36.5L-128.5 -35.9L-130.2 -38.2L-125.8 -43.0L-128.4 -47.2L-126.4 -56.3L-121.1 -63.6L-120.2 -67.7L-119.6 -78.6L-124.0 -78.8L-127.8 -82.2L-124.4 -96.2Z","51":"M-163.6 82.2L-133.2 83.7L-131.1 89.2L-128.5 87.9L-121.2 89.7L-119.0 95.8L-115.1 99.7L-111.5 99.3L-112.8 100.4L-108.5 107.7L-102.3 107.9L-100.4 109.1L-100.9 111.8L-94.2 108.6L-89.8 118.8L-85.5 120.2L-84.2 122.6L-80.6 122.7L-79.0 125.2L-71.3 122.5L-64.4 122.7L-55.7 117.8L-47.1 119.1L-48.3 124.9L-44.9 126.2L-42.7 136.1L-39.4 138.3L-31.7 135.3L-27.8 130.0L-24.6 130.7L-24.6 132.2L-19.7 131.3L-16.1 135.2L-9.9 134.0L-6.2 135.3L-1.0 132.5L-0.6 135.2L2.1 134.7L2.3 137.8L9.8 140.0L8.9 135.7L13.4 130.4L12.2 128.4L15.4 129.8L22.0 127.1L20.5 129.1L24.2 129.4L21.5 131.8L27.8 136.7L32.0 137.0L33.5 142.5L36.8 145.4L25.4 153.4L37.4 178.8L39.4 193.9L30.8 206.3L40.3 201.9L45.9 205.5L45.5 215.3L39.1 215.5L36.8 218.3L46.5 221.7L41.1 233.5L29.5 237.2L27.7 235.6L20.9 243.7L19.6 246.1L22.2 248.3L19.4 255.6L22.3 257.2L24.8 264.1L14.6 272.4L16.3 275.0L14.5 277.6L24.0 280.6L34.2 295.4L40.1 296.8L39.1 303.8L41.5 307.1L37.6 307.1L38.6 311.9L36.2 312.3L35.7 315.2L27.9 313.8L25.2 318.3L19.3 313.8L10.1 320.8L0.2 318.3L-0.6 316.5L-4.6 317.4L-5.2 320.0L-8.1 319.8L-10.2 325.7L4.7 326.4L7.1 331.2L6.6 337.5L8.1 337.8L2.0 338.4L-4.9 344.0L-7.5 342.6L-9.4 344.8L-11.8 344.1L-9.3 353.5L-5.0 352.8L-7.9 357.3L-4.5 364.7L-6.1 365.6L-21.6 361.2L-23.9 362.8L-30.7 362.6L-31.8 364.5L-32.5 362.5L-38.6 361.2L-39.2 358.1L-37.7 357.9L-40.1 357.1L-52.1 358.7L-57.5 362.9L-58.2 366.6L-62.4 365.7L-63.2 360.2L-65.5 359.3L-69.1 362.2L-84.6 357.1L-99.7 343.2L-103.7 341.8L-107.1 337.2L-102.9 332.0L-105.5 327.8L-106.5 325.8L-104.2 324.3L-105.4 321.8L-103.0 318.2L-105.4 315.4L-104.2 311.7L-110.3 305.4L-117.8 308.2L-122.3 304.8L-124.4 309.4L-138.8 307.7L-146.0 314.6L-156.9 309.8L-161.5 321.1L-167.4 323.4L-173.4 321.8L-177.0 325.2L-178.3 333.9L-180.5 332.2L-184.6 341.4L-190.6 340.4L-193.2 341.9L-195.0 350.6L-204.8 348.8L-202.4 352.7L-203.8 356.0L-202.1 361.3L-205.3 367.2L-210.7 369.9L-216.6 365.4L-223.4 365.7L-229.2 362.4L-236.5 364.0L-239.9 361.9L-249.3 363.1L-251.5 361.3L-253.0 349.7L-257.7 351.4L-260.1 346.5L-262.3 347.2L-262.9 340.9L-266.5 341.6L-268.2 335.4L-271.7 332.2L-275.7 331.6L-272.7 327.4L-281.3 327.1L-284.8 330.4L-290.2 331.3L-288.2 325.3L-292.4 321.9L-290.9 317.5L-285.8 314.8L-284.5 310.8L-287.4 307.8L-286.2 297.9L-291.6 298.3L-294.9 291.3L-299.1 293.3L-301.9 291.0L-299.1 283.0L-294.7 284.5L-292.1 283.5L-291.7 280.6L-292.1 276.7L-296.1 277.6L-300.1 274.9L-297.5 272.1L-290.8 274.2L-286.1 271.1L-283.8 273.9L-282.5 272.9L-281.6 266.6L-283.6 256.5L-279.4 254.6L-273.7 241.6L-264.8 240.7L-264.0 232.9L-258.0 231.3L-260.4 226.0L-258.4 224.1L-254.1 224.2L-253.6 218.8L-250.1 211.9L-245.8 211.9L-242.1 208.7L-245.1 201.2L-248.0 199.4L-255.3 202.4L-261.2 202.3L-261.7 200.7L-261.2 194.0L-258.6 193.2L-256.7 189.6L-253.5 190.3L-250.4 188.2L-256.1 175.1L-257.9 176.2L-258.6 174.2L-254.2 168.2L-253.9 164.4L-247.3 165.2L-240.1 163.4L-236.8 167.5L-227.1 162.5L-226.6 155.8L-231.0 155.6L-232.0 157.2L-235.0 155.7L-238.0 152.4L-236.4 149.1L-237.7 146.8L-241.3 149.4L-241.3 146.9L-247.4 143.6L-247.7 141.6L-245.1 141.5L-242.0 137.2L-245.7 129.2L-247.2 131.1L-245.6 126.0L-247.7 123.3L-246.1 120.6L-250.5 115.9L-249.3 112.2L-243.9 108.3L-228.4 104.5L-228.7 100.9L-221.0 98.3L-220.5 99.5L-215.7 97.3L-211.1 97.8L-205.0 101.8L-203.7 98.8L-206.0 95.4L-204.3 95.6L-203.5 88.5L-211.5 83.2L-199.0 82.3L-195.9 86.3L-192.8 85.7L-189.7 81.6L-182.0 91.3L-174.9 91.1L-171.1 97.5L-166.3 97.0L-165.3 84.8L-163.6 82.2Z","52":"M-31.8 364.5L-30.7 362.6L-23.9 362.8L-21.6 361.2L-4.4 365.1L-7.9 357.3L-5.0 352.8L-9.3 353.5L-11.8 344.1L-9.4 344.8L-7.5 342.6L-4.9 344.0L2.0 338.4L8.1 337.8L6.6 337.5L7.1 331.2L4.7 326.4L-10.2 325.7L-8.1 319.8L-5.2 320.0L-4.6 317.4L-0.6 316.5L0.2 318.3L10.1 320.8L19.3 313.8L25.2 318.3L27.9 313.8L28.6 315.1L33.1 313.6L40.1 317.1L40.5 320.5L36.6 323.6L39.5 331.6L37.0 335.4L38.3 338.0L45.1 338.1L50.2 332.0L53.2 343.8L63.5 343.8L63.1 347.3L69.2 355.3L73.6 353.8L79.9 359.7L79.5 362.6L82.3 362.3L83.1 365.5L85.2 366.2L86.3 364.4L100.9 372.1L102.9 369.6L105.3 372.1L107.6 371.7L114.0 382.0L119.0 384.1L122.4 383.2L124.9 392.6L130.0 396.7L131.1 395.7L133.7 399.7L137.4 399.4L127.1 408.7L121.6 409.8L124.5 412.7L132.0 413.7L126.9 419.8L126.5 425.6L128.6 429.3L136.0 422.5L137.6 423.5L140.1 421.2L149.8 424.2L149.3 428.5L152.0 433.5L163.0 447.3L167.8 442.0L174.5 447.4L176.7 449.6L174.1 458.2L181.7 462.3L183.9 460.6L190.4 467.0L192.9 472.2L193.1 475.0L186.9 474.8L182.2 478.4L183.4 488.9L177.5 497.0L180.6 501.0L175.8 502.4L171.5 509.0L177.2 514.0L177.5 508.5L185.8 511.4L186.3 514.7L191.0 519.3L190.9 522.0L195.0 520.1L200.2 526.6L202.8 525.5L202.7 529.1L206.6 537.0L206.3 540.5L203.2 543.4L205.0 551.6L208.8 553.4L211.5 549.9L214.4 550.0L217.4 544.2L219.9 554.1L222.3 554.1L226.7 562.0L225.3 568.6L218.0 567.2L212.1 578.6L213.7 582.2L211.5 583.7L214.0 582.8L213.6 584.2L206.9 585.8L207.5 582.9L199.5 581.8L195.9 585.1L197.3 591.5L195.2 594.7L184.9 594.0L182.6 598.0L181.6 607.7L182.3 610.6L187.6 610.9L188.6 618.6L184.5 621.9L185.5 624.8L183.0 627.8L185.2 631.7L184.6 638.2L178.8 638.1L175.5 641.2L164.6 642.4L162.2 633.2L158.4 630.9L150.4 642.0L140.5 638.2L137.8 641.3L133.0 642.7L127.2 640.4L124.3 641.8L122.7 648.3L124.2 650.4L119.9 654.2L117.1 659.6L117.4 664.1L114.3 667.6L110.7 667.3L111.4 664.0L106.5 661.5L101.4 664.1L97.0 668.8L97.1 671.6L92.5 673.1L88.6 666.7L93.0 658.4L88.4 660.1L83.0 652.0L74.9 648.6L76.0 639.4L72.5 639.5L67.5 649.1L64.7 650.4L61.2 649.5L60.2 646.5L56.4 647.2L52.8 643.4L49.5 643.5L47.4 640.8L51.0 634.9L44.3 635.4L44.3 630.0L39.1 632.8L37.5 636.5L31.6 637.8L32.2 636.0L28.4 632.8L32.1 623.7L31.8 621.8L29.0 622.7L31.0 620.1L29.5 613.2L27.0 611.7L21.8 614.2L20.8 608.3L34.4 600.9L36.9 594.5L29.8 588.2L30.4 584.1L28.4 579.4L22.8 577.8L23.0 573.1L17.6 561.8L10.5 563.0L8.6 569.8L3.0 566.4L2.4 562.8L5.7 561.7L9.8 555.5L8.0 551.8L5.3 548.8L-7.1 547.9L-5.3 541.3L-2.3 539.5L-5.7 537.4L-6.6 533.8L-15.0 534.9L-21.2 533.4L-24.5 529.8L-22.4 529.5L-24.4 527.3L-20.5 521.5L-27.5 512.8L-34.4 510.7L-24.1 507.4L-24.6 504.0L-20.3 502.0L-18.7 497.7L-3.3 502.4L3.1 502.3L1.8 494.6L6.9 490.2L3.6 487.4L3.6 482.1L9.4 471.9L8.8 468.2L3.2 464.9L7.2 462.4L5.9 459.1L4.1 459.6L5.3 453.2L8.8 450.3L4.7 444.7L6.5 440.6L3.7 438.1L1.3 438.7L-1.2 432.0L4.2 425.8L-0.9 424.9L-5.4 421.1L-8.8 421.2L-13.9 417.9L-12.7 411.1L-15.3 409.6L-21.8 408.5L-24.3 410.0L-25.4 408.4L-23.7 406.7L-29.3 401.4L-27.7 399.1L-30.1 396.7L-30.0 394.0L-40.4 387.3L-40.7 384.9L-35.3 384.3L-34.3 372.9L-30.4 369.1L-31.8 364.5Z","54":"M134.1 80.0L137.7 77.3L137.6 79.2L133.8 81.8L134.1 80.0ZM128.4 56.2L131.8 50.5L136.8 56.3L135.7 55.6L134.7 57.9L128.4 56.2ZM138.0 52.6L140.7 49.4L152.9 46.8L156.0 42.2L163.9 44.6L167.7 49.8L169.6 41.0L174.4 35.5L178.2 34.4L187.0 39.0L193.6 37.0L194.7 39.2L198.7 37.8L198.9 31.9L201.7 31.3L206.0 35.0L211.1 36.1L209.4 37.9L211.4 39.7L215.6 38.0L217.4 42.0L215.0 44.1L218.4 49.0L222.4 52.1L227.5 52.7L228.5 57.9L230.3 56.3L231.6 57.6L235.2 56.4L237.4 58.9L235.6 60.9L238.0 67.4L235.5 69.0L237.9 74.2L235.0 75.2L231.4 81.5L234.7 82.5L235.9 85.3L236.5 90.9L234.2 92.7L237.4 96.8L240.8 96.4L242.3 101.3L245.5 101.8L238.4 102.9L237.7 104.9L247.0 114.6L249.5 111.7L250.9 112.5L251.2 130.2L252.5 129.0L256.9 132.1L255.0 141.0L252.1 141.6L249.2 146.3L247.5 145.5L245.6 150.2L246.2 152.9L251.5 153.9L251.7 156.0L257.1 159.8L252.2 163.8L247.8 163.2L249.4 165.1L246.2 166.6L247.1 169.3L249.5 169.7L247.4 171.8L251.1 177.1L249.6 178.4L235.6 178.0L234.2 183.5L237.5 185.4L236.4 190.7L239.7 192.3L241.3 198.0L244.0 200.0L247.4 199.1L251.3 202.1L253.2 201.3L254.9 206.2L259.7 208.9L259.6 218.7L256.4 216.3L256.8 218.3L259.8 220.8L265.8 219.4L264.8 222.3L267.3 225.2L274.8 223.5L278.1 234.3L281.8 234.8L283.5 231.4L286.5 231.3L287.6 234.3L297.3 232.9L297.6 236.7L299.9 236.0L301.3 237.9L307.6 234.8L311.1 236.6L311.2 240.3L316.1 238.7L315.7 241.7L319.4 243.2L319.7 245.5L313.3 251.7L315.8 252.6L316.2 257.2L313.3 256.2L313.6 261.1L310.3 262.9L315.0 267.1L318.1 265.6L322.0 266.8L321.8 269.2L317.3 267.9L313.9 270.0L320.7 270.5L321.7 274.0L325.3 273.7L323.4 276.6L326.0 284.6L328.7 282.8L334.0 286.0L341.7 281.6L344.3 284.8L345.9 284.3L346.3 288.7L353.1 288.5L358.6 292.6L357.2 294.9L359.1 292.8L363.5 294.3L369.3 292.0L371.8 297.4L376.2 300.7L377.1 305.1L383.1 306.1L385.5 309.8L389.7 307.6L391.0 309.0L393.5 313.8L391.5 320.5L395.5 315.2L396.8 318.9L399.3 318.3L404.0 321.7L411.2 319.9L412.0 325.6L415.0 325.1L414.2 327.0L416.0 328.7L421.9 327.1L427.4 328.5L431.1 335.5L439.4 334.4L443.0 335.9L445.0 331.6L447.2 331.0L450.4 336.4L449.3 337.6L451.7 338.9L465.3 339.3L465.6 341.2L460.6 344.6L466.1 348.9L469.3 348.8L473.5 358.0L479.8 360.1L479.8 361.4L474.0 362.2L478.9 363.0L475.7 367.2L479.2 370.7L483.7 368.7L488.2 370.4L482.0 370.6L463.4 380.9L457.8 381.7L439.1 401.3L434.7 400.6L433.4 395.2L425.7 401.7L422.6 408.3L418.4 406.0L415.9 409.7L417.3 406.3L412.7 407.4L412.2 403.2L406.8 403.3L401.5 399.7L400.0 401.7L398.4 402.8L392.0 398.7L386.8 398.2L385.5 386.4L382.3 383.5L374.1 387.5L370.3 393.9L373.9 401.5L372.1 402.4L363.2 396.9L356.2 402.5L354.3 401.5L349.9 404.1L347.0 401.4L342.4 402.9L337.4 409.5L334.6 408.3L332.5 410.0L333.4 404.2L331.4 404.9L330.9 402.2L326.2 405.6L320.3 405.5L314.9 402.8L312.7 395.9L309.6 399.5L307.4 398.6L305.3 405.0L301.9 405.4L299.6 408.0L296.2 406.6L290.6 408.6L287.9 407.9L288.7 403.2L286.9 405.3L281.9 404.0L282.4 413.2L279.0 418.3L276.6 417.7L274.9 422.0L269.8 419.6L271.1 417.1L268.4 412.6L264.7 415.1L266.5 415.2L267.1 417.7L265.3 420.1L260.9 418.0L255.3 421.0L250.9 419.1L251.3 420.6L246.0 423.6L241.5 423.1L240.3 420.7L240.3 415.6L238.4 414.9L240.6 411.2L238.2 406.8L236.1 406.0L234.8 409.1L232.9 405.4L230.0 407.0L231.4 405.2L230.5 400.9L232.2 398.1L234.2 400.0L235.6 396.1L228.5 395.5L230.8 397.6L227.9 405.4L223.3 406.7L219.5 404.0L228.7 392.0L226.1 389.7L227.3 386.3L225.9 384.7L229.7 381.2L230.1 376.5L226.4 376.7L220.9 372.6L217.5 372.6L213.3 375.8L210.0 375.3L205.0 380.3L200.3 375.9L199.6 370.9L200.6 363.3L202.7 361.5L192.8 357.6L189.4 353.3L190.6 345.2L196.0 343.2L199.9 339.4L205.6 340.1L208.4 334.4L206.2 333.1L201.8 335.9L198.9 335.6L199.4 332.2L195.6 325.4L196.6 317.6L200.2 309.8L197.7 307.5L198.2 305.5L195.4 305.3L190.6 299.5L192.0 298.1L189.5 295.8L192.0 293.1L193.4 294.4L195.4 293.1L194.3 287.4L202.7 281.1L203.1 278.1L199.8 279.8L198.6 277.9L201.1 276.4L204.0 267.4L200.2 254.4L204.9 252.6L205.8 249.9L200.6 246.5L196.6 239.9L198.2 238.1L203.2 237.4L204.3 236.2L202.8 235.3L205.0 235.0L206.7 231.0L214.9 231.2L218.4 227.0L214.6 223.1L215.0 221.1L207.9 217.8L213.7 211.2L210.9 210.5L214.2 202.7L219.2 199.5L215.4 195.5L215.4 191.9L209.2 193.6L208.8 192.4L210.4 186.4L213.4 184.2L211.6 182.7L212.4 178.2L204.3 176.8L201.9 179.2L198.5 177.0L196.5 173.0L197.8 170.0L201.7 168.1L198.4 167.2L199.3 163.9L196.0 162.4L200.5 149.4L199.2 148.1L191.8 150.0L190.6 143.4L195.1 138.9L191.0 133.2L193.0 130.2L191.7 126.4L199.5 123.1L201.2 115.2L199.9 111.0L193.6 113.1L191.5 109.3L190.7 106.4L194.5 103.5L194.8 98.8L191.0 95.2L189.2 95.8L188.2 89.1L183.8 86.0L185.5 84.4L184.7 78.7L182.6 79.4L172.7 71.9L168.7 74.2L169.0 77.3L168.5 75.7L161.9 78.2L159.0 76.4L150.3 81.6L144.1 81.2L143.0 86.9L140.0 89.7L139.0 85.0L133.0 83.2L138.4 80.6L139.1 82.8L143.6 81.5L145.9 77.1L138.1 75.2L141.5 68.5L135.9 66.6L138.0 64.3L136.6 61.0L137.7 57.9L136.3 57.5L138.5 57.3L140.5 53.5L138.0 52.6Z","57":"M596.7 195.7L597.3 198.3L590.6 206.8L591.7 209.2L586.6 216.6L587.6 218.1L584.7 227.0L579.0 231.9L579.9 234.0L575.7 235.1L573.5 231.2L572.2 232.5L568.4 231.2L564.9 229.2L563.7 225.7L558.6 225.2L557.8 223.6L543.9 228.9L538.1 226.9L531.3 231.5L527.0 227.2L523.6 227.3L524.2 221.8L512.8 217.2L506.4 219.7L499.0 211.2L488.7 211.2L487.9 203.6L486.1 202.7L487.4 201.2L485.0 199.4L483.7 194.1L487.4 191.1L483.1 188.1L479.8 191.0L478.2 189.3L476.4 192.2L478.7 197.0L473.2 204.1L472.1 208.5L473.6 210.0L468.5 217.4L470.8 220.6L467.8 223.2L468.9 227.4L459.8 226.2L455.9 236.5L453.6 237.4L450.3 234.4L449.4 237.8L452.6 238.3L454.6 244.1L452.5 247.5L459.7 248.4L472.3 254.0L472.8 258.8L482.4 257.8L483.2 260.0L481.5 261.9L473.0 262.8L473.1 272.9L480.7 274.4L476.3 278.0L478.6 282.5L488.9 277.5L488.4 273.8L493.4 270.8L492.0 266.7L493.6 263.4L499.1 264.3L498.7 262.8L501.5 261.9L503.6 264.8L501.7 267.0L508.0 271.3L509.2 268.3L514.1 272.4L517.5 271.4L514.0 274.6L517.6 278.3L519.4 277.0L523.0 278.6L523.7 282.5L528.5 288.4L524.2 293.0L517.2 312.0L513.5 312.9L518.2 322.2L526.6 323.0L521.7 330.6L517.6 332.2L521.3 333.4L516.2 342.5L518.3 345.1L508.3 357.8L502.9 359.0L501.7 362.7L497.7 365.9L494.1 364.5L493.5 366.1L490.7 365.7L486.3 362.7L481.6 365.4L478.9 363.0L474.7 362.8L479.8 360.1L473.5 358.0L469.3 348.8L466.1 348.9L460.6 344.6L465.6 341.2L465.3 339.3L451.7 338.9L449.3 337.6L450.4 336.4L447.2 331.0L445.0 331.6L443.0 335.9L439.4 334.4L432.6 335.9L429.0 334.0L426.7 328.2L421.9 327.1L416.0 328.7L414.2 327.0L415.0 325.1L412.0 325.6L411.2 319.9L404.0 321.7L399.3 318.3L396.8 318.9L395.5 315.2L391.5 320.5L393.5 313.8L391.0 309.0L389.7 307.6L385.5 309.8L383.1 306.1L377.1 305.1L376.2 300.7L371.8 297.4L369.3 292.0L363.5 294.3L359.1 292.8L357.2 294.9L358.6 292.6L353.1 288.5L346.3 288.7L345.9 284.3L344.3 284.8L341.7 281.6L334.0 286.0L328.7 282.8L326.0 284.6L323.4 276.6L325.3 273.7L321.7 274.0L320.7 270.5L313.9 270.0L317.3 267.9L321.8 269.2L322.0 266.8L318.1 265.6L315.0 267.1L310.3 262.9L313.6 261.1L313.3 256.2L316.2 257.2L315.8 252.6L313.3 251.7L319.7 245.5L319.4 243.2L315.7 241.7L316.1 238.7L311.2 240.3L311.1 236.6L307.6 234.8L301.3 237.9L299.9 236.0L297.6 236.7L297.3 232.9L287.6 234.3L286.5 231.3L283.5 231.4L280.2 234.9L276.6 232.9L277.5 229.6L276.2 229.6L274.8 223.5L267.3 225.2L264.8 222.3L265.8 219.4L259.8 220.8L256.8 218.3L256.4 216.3L259.6 218.7L259.7 208.9L254.9 206.2L253.2 201.3L251.3 202.1L247.4 199.1L244.0 200.0L241.3 198.0L239.7 192.3L236.4 190.7L237.5 185.4L234.2 183.5L235.6 178.0L249.6 178.4L251.1 177.1L247.4 171.8L249.5 169.7L247.1 169.3L246.2 166.6L249.4 165.1L247.8 163.2L252.2 163.8L257.1 159.8L251.7 156.0L251.5 153.9L246.2 152.9L245.6 150.2L247.5 145.5L249.2 146.3L252.1 141.6L255.0 141.0L256.9 132.1L252.5 129.0L251.2 130.2L250.9 112.5L249.5 111.7L247.0 114.6L237.7 104.9L238.4 102.9L245.5 101.8L242.3 101.3L240.8 96.4L237.4 96.8L234.2 92.7L236.5 90.9L235.9 85.3L234.7 82.5L231.4 81.5L235.0 75.2L237.9 74.2L235.5 69.0L238.0 67.4L235.6 60.9L237.7 59.6L235.2 56.4L228.3 57.8L227.2 53.0L231.4 51.0L237.4 51.4L244.3 54.6L244.6 63.1L247.5 63.8L246.4 67.5L249.6 65.7L251.7 67.3L256.0 66.0L255.9 68.4L259.0 68.6L262.4 62.6L267.0 63.4L268.6 66.2L271.5 66.9L271.2 62.2L276.3 60.3L277.2 53.7L280.1 54.3L280.0 56.1L284.5 53.9L283.0 50.5L287.1 48.5L295.6 49.6L300.1 49.1L301.1 47.0L309.3 50.6L311.4 56.6L313.3 55.3L312.9 58.1L316.4 58.1L320.9 62.4L324.9 62.3L327.3 64.8L328.0 61.6L333.5 63.2L340.8 59.1L343.5 62.5L348.6 62.5L368.0 77.2L364.1 80.6L364.7 83.6L367.1 84.1L369.5 87.8L374.5 88.9L373.9 94.1L376.2 93.2L377.7 94.8L374.7 100.2L371.8 97.4L369.6 98.3L370.0 101.0L372.6 104.9L376.1 106.2L374.9 109.2L380.6 115.8L382.6 115.4L388.6 122.4L392.2 122.7L390.3 130.1L396.3 132.6L395.2 134.9L397.6 143.8L403.4 142.5L405.2 146.6L400.9 152.3L406.6 160.4L416.4 158.9L427.0 164.3L429.8 162.4L429.0 157.3L432.8 155.3L427.7 144.3L433.1 141.5L439.3 145.8L446.3 141.0L448.9 141.4L453.5 147.6L456.8 145.5L464.3 152.5L466.5 150.8L469.5 151.6L467.9 158.3L471.8 168.3L471.7 174.7L473.6 176.8L480.9 171.2L479.1 165.2L483.5 163.0L486.1 164.2L484.1 168.3L488.8 167.4L490.9 171.7L495.7 174.2L497.3 171.7L501.1 170.7L504.0 176.0L506.3 173.0L514.1 171.3L518.5 173.6L521.8 173.0L522.0 175.5L524.3 176.0L530.7 167.1L539.1 166.3L539.7 157.5L556.3 153.7L554.5 155.1L554.6 160.2L556.9 158.7L559.5 160.7L566.8 158.4L567.2 163.1L569.4 163.2L565.8 169.1L571.7 174.6L574.2 181.8L581.4 187.2L589.2 186.3L595.5 189.4L596.7 195.7Z","88":"M137.8 400.3L146.7 403.8L147.6 397.1L157.0 393.7L160.4 396.8L164.0 393.3L168.5 394.0L170.0 398.6L169.2 393.4L176.6 388.1L173.3 384.7L174.3 383.7L182.4 384.1L190.6 387.6L194.7 385.7L200.3 375.9L205.0 380.3L210.0 375.3L212.6 376.0L216.5 372.8L220.9 372.6L226.4 376.7L230.1 376.5L229.7 381.2L225.9 384.7L227.3 386.3L226.1 389.7L228.7 392.0L219.5 404.0L223.3 406.7L227.9 405.4L230.8 397.6L228.5 395.5L233.9 395.4L235.6 396.1L234.2 400.0L232.2 398.1L230.5 400.9L231.4 405.2L230.0 407.0L232.9 405.4L234.8 409.1L236.1 406.0L239.7 408.6L240.6 411.2L238.4 414.9L240.3 415.6L241.5 423.1L246.0 423.6L251.3 420.6L250.9 419.1L255.3 421.0L260.9 418.0L265.3 420.1L267.1 417.7L266.5 415.2L264.7 415.1L268.4 412.6L271.1 417.1L269.8 419.6L274.9 422.0L276.6 417.7L279.0 418.3L282.4 413.2L281.9 404.0L286.9 405.3L288.7 403.2L287.9 407.9L290.6 408.6L296.2 406.6L299.6 408.0L301.9 405.4L305.3 405.0L307.4 398.6L309.6 399.5L310.0 397.4L311.9 398.0L313.3 395.9L315.3 403.3L325.1 405.8L330.9 402.2L331.4 404.9L333.4 404.2L331.6 408.8L332.5 410.0L334.9 408.3L335.8 410.1L342.4 402.9L347.0 401.4L349.9 404.1L354.3 401.5L356.2 402.5L363.2 396.9L372.1 402.4L373.9 401.5L370.3 393.9L374.1 387.5L382.3 383.5L385.5 386.4L386.8 398.2L392.0 398.7L398.4 402.8L401.5 399.7L406.8 403.3L412.2 403.2L412.7 407.4L417.3 406.3L415.9 409.7L418.4 406.0L421.9 408.5L425.7 401.7L433.4 395.2L434.7 400.6L439.1 401.3L457.8 381.7L463.4 380.9L482.0 370.6L488.2 370.4L487.7 373.1L490.9 375.6L481.3 373.6L481.9 378.2L486.8 379.7L487.2 383.0L483.7 390.5L485.4 394.3L482.3 398.5L482.7 405.3L480.1 407.8L485.2 413.9L478.2 422.4L484.9 425.1L487.6 428.6L494.6 428.6L498.0 425.7L501.0 426.7L499.6 431.2L502.7 431.4L504.1 436.0L503.1 438.7L498.6 440.2L499.5 442.9L490.3 456.3L488.2 466.4L484.9 471.1L483.2 475.2L480.3 476.8L474.5 490.8L476.9 494.5L479.9 494.6L478.3 501.3L473.0 509.6L468.4 513.1L462.3 529.3L453.8 536.3L450.2 536.5L450.1 542.5L447.4 545.4L445.0 554.3L446.3 559.0L443.7 562.4L446.4 563.0L447.0 565.4L444.8 569.1L440.2 571.6L440.4 573.7L442.9 574.5L442.3 579.9L445.1 584.7L440.0 590.3L431.9 593.4L428.0 592.9L424.7 596.7L418.1 591.4L416.0 584.4L406.5 581.0L387.1 567.6L386.2 562.9L378.2 554.1L369.5 558.5L365.4 567.6L356.8 569.8L351.5 573.3L351.4 570.9L346.8 566.4L348.2 563.0L345.3 561.6L342.3 554.8L336.7 554.7L336.0 551.5L332.5 549.0L326.7 548.8L318.6 552.8L311.4 550.6L300.6 558.0L293.6 558.3L294.2 553.5L288.7 550.4L285.7 551.7L283.4 546.7L281.9 547.3L285.0 545.0L282.5 538.2L283.2 534.1L278.0 528.5L273.3 532.3L265.5 531.2L258.8 534.9L256.9 539.3L254.1 540.4L255.6 542.3L251.2 549.9L243.9 550.1L243.5 553.3L239.4 557.2L234.9 556.4L241.7 546.6L239.0 543.0L235.8 543.6L232.6 547.2L232.7 553.3L228.9 554.2L228.3 558.6L225.7 560.2L222.3 554.1L219.9 554.1L217.4 544.2L214.4 550.0L211.5 549.9L208.8 553.4L205.0 551.6L203.2 543.4L206.3 540.5L206.6 537.0L202.7 529.1L202.8 525.5L200.2 526.6L195.0 520.1L190.9 522.0L191.0 519.3L186.3 514.7L185.8 511.4L177.5 508.5L177.2 514.0L171.5 509.0L175.8 502.4L180.6 501.0L177.5 497.0L183.4 488.9L182.2 478.4L186.9 474.8L193.1 475.0L192.9 472.2L190.4 467.0L183.9 460.6L181.7 462.3L174.1 458.2L176.7 449.6L174.5 447.4L167.8 442.0L163.0 447.3L152.0 433.5L149.3 428.5L149.8 424.2L140.1 421.2L137.6 423.5L136.0 422.5L128.6 429.3L126.5 425.6L126.9 419.8L132.0 413.7L124.5 412.7L121.6 409.8L127.1 408.7L132.8 402.1L137.8 400.3Z"},"dots":[[196,120],[183,185],[155,332],[183,375],[188,157],[171,361],[196,158],[175,339],[187,361],[192,375],[186,321],[197,338],[191,327],[191,334],[180,370],[169,316],[195,363],[121,375],[94,361],[158,161],[147,132],[153,134],[154,150],[181,153],[144,148],[149,142],[140,155],[173,143],[168,137],[162,145],[157,129],[178,159],[165,156],[189,145],[154,155],[159,139],[140,162],[186,141],[175,151],[185,344],[191,194],[192,183],[202,185],[208,184],[198,180],[191,165],[187,189],[196,172],[195,201],[28,283],[68,203],[188,202],[73,290],[121,266],[47,200],[85,225],[75,279],[104,257],[46,291],[151,162],[158,185],[129,219],[171,163],[50,211],[65,269],[147,168],[97,237],[62,296],[169,194],[74,254],[30,277],[129,269],[87,232],[113,232],[46,286],[95,290],[166,205],[162,191],[95,264],[89,242],[98,275],[65,219],[62,284],[59,211],[129,245],[173,180],[102,282],[117,263],[105,325],[93,302],[177,202],[153,177],[179,168],[173,198],[84,201],[98,223],[127,235],[45,245],[47,264],[108,275],[67,198],[112,269],[121,274],[99,325],[54,239],[101,286],[107,329],[104,240],[81,298],[187,180],[164,174],[114,325],[36,285],[122,318],[151,196],[56,273],[86,277],[117,332],[105,303],[87,317],[111,333],[25,254],[104,230],[49,270],[113,248],[33,251],[74,211],[188,173],[111,243],[179,176],[69,227],[20,272],[75,239],[19,278],[87,287],[33,269],[179,182],[44,299],[157,171],[90,249],[96,269],[123,250],[121,335],[164,200],[108,292],[177,189],[75,294],[89,261],[90,298],[32,241],[85,304],[119,227],[180,205],[53,297],[168,187],[49,221],[97,304],[43,277],[60,232],[80,271],[101,311],[114,253],[169,169],[113,260],[59,206],[153,169],[134,225],[35,260],[56,257],[43,258],[54,248],[131,113],[122,61],[101,39],[181,117],[111,28],[175,111],[124,47],[44,127],[68,314],[111,352],[128,367],[86,340],[71,350],[95,143],[89,343],[137,346],[142,378],[134,357],[74,343],[143,318],[138,325],[81,337],[85,350],[86,326],[115,361],[125,348],[76,330],[130,392],[57,337],[146,391],[137,378],[36,157],[36,135],[186,370],[172,390],[41,139],[163,392],[168,378],[166,383],[146,331],[71,88],[178,350],[185,331],[190,383],[185,354],[166,370],[65,331],[161,361],[112,373],[176,356],[181,380],[58,314],[69,324],[154,344],[178,364],[167,349],[60,321],[165,329],[158,337],[53,304],[148,364],[135,353],[127,328],[103,349],[150,353],[91,332],[107,342],[132,332],[92,321],[154,320],[137,334],[68,340],[121,341],[102,335],[133,206],[119,192],[141,228],[117,171],[122,155],[134,165],[87,159],[162,274],[69,174],[61,305],[74,178],[142,293],[56,176],[157,295],[119,281],[129,187],[80,166],[117,180],[175,296],[131,151],[178,276],[64,193],[132,200],[136,283],[97,214],[186,234],[85,169],[109,181],[154,269],[121,200],[83,152],[121,306],[92,177],[91,199],[110,216],[58,189],[72,163],[117,214],[145,193],[87,210],[134,305],[111,194],[92,168],[138,180],[177,304],[88,185],[100,204],[111,158],[123,288],[93,191],[148,277],[178,253],[115,166],[124,206],[77,189],[114,305],[170,265],[59,161],[146,255],[188,264],[43,151],[189,272],[183,243],[175,229],[144,248],[138,236],[164,213],[125,296],[99,159],[173,276],[153,259],[129,173],[188,283],[78,194],[137,256],[138,261],[150,219],[163,225],[161,309],[99,191],[152,284],[182,256],[151,237],[131,277],[152,311],[73,309],[191,249],[46,160],[199,234],[141,242],[155,275],[198,266],[144,205],[149,230],[169,272],[181,208],[159,249],[141,272],[135,314],[158,218],[126,215],[185,310],[140,213],[169,236],[154,206],[194,216],[167,285],[192,256],[210,225],[203,192],[207,203],[201,248],[193,313],[197,248],[42,331],[39,314],[46,307],[50,311],[46,317],[112,130],[125,128],[62,94],[136,119],[129,52],[85,133],[139,138],[159,108],[106,123],[68,49],[108,136],[46,130],[54,140],[68,97],[105,118],[96,138],[63,106],[126,102],[133,90],[130,142],[170,97],[132,59],[97,129],[50,114],[108,58],[116,123],[120,75],[109,64],[164,116],[110,71],[123,136],[69,43],[133,69],[138,95],[73,79],[67,131],[117,47],[97,84],[170,104],[178,98],[140,130],[102,54],[119,72],[77,80],[75,71],[168,122],[112,140],[56,149],[58,137],[108,49],[129,119],[176,131],[175,80],[67,31],[121,30],[68,148],[93,57],[54,99],[64,67],[61,59],[103,86],[121,145],[107,91],[121,22],[73,108],[92,43],[111,147],[104,44],[58,117],[74,96],[78,127],[86,115],[128,82],[185,117],[80,90],[134,42],[110,98],[55,124],[82,145],[184,127],[114,108],[90,94],[88,122],[147,123],[66,70],[72,34],[90,36],[63,53],[82,99],[92,78],[116,91],[75,137],[151,101],[101,149],[76,41],[84,84],[120,117],[67,75],[65,27],[88,68],[66,116],[86,40],[83,32],[123,95],[162,93],[63,39],[105,132],[111,103],[137,107],[53,107],[171,88],[140,79],[150,85],[184,93],[75,120],[97,107],[162,82],[186,106],[80,53],[128,30],[111,41],[114,35],[136,147],[135,52],[128,41],[127,37],[61,85],[145,98],[91,103],[125,88],[118,110],[73,65],[190,121],[36,167],[40,189],[40,178],[35,171]],"t":{"Foameix-Ornel":[167.7,136.7],"Étain":[172.8,142.7],"Verdun":[115.1,165.8],"Bar-le-Duc":[73.0,289.8],"Commercy":[157.0,295.0],"Saint-Mihiel":[159.5,249.3],"Stenay":[80.0,53.3],"Montmédy":[116.9,47.3],"Spincourt":[185.8,106.0],"Fresnes-en-Woëvre":[173.0,180.2]}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- hero scene ---------- */
+const scene=$('#scene');
+{
+let s=7,rnd=()=>(s=s*16807%2147483647)/2147483647;
+let stars='';for(let i=0;i<80;i++){const tw=i%6===0;stars+=`<circle ${tw?`class="tw" style="--d:${(rnd()*3).toFixed(2)}s"`:''} cx="${(rnd()*1200).toFixed(0)}" cy="${(rnd()*300).toFixed(0)}" r="${(rnd()*1.6+.5).toFixed(1)}" fill="#fff" opacity="${(rnd()*.5+.25).toFixed(2)}"/>`}
+let bars='';for(let x=402;x<=636;x+=17)bars+=`<rect x="${x}" y="478" width="6" height="74" rx="2" fill="#0a204f"/>`;
+let n=0;
+const win=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="#142e66"/><g class="lit" style="--d:${(.15+.35*n++).toFixed(2)}s"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="#ffd466"/><rect x="${x}" y="${y}" width="${w}" height="${h/2}" rx="4" fill="#fff3c4" opacity=".55"/></g><path d="M${x+w/2} ${y}V${y+h}M${x} ${y+h/2}H${x+w}" stroke="#c9d0ee" stroke-width="5"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="none" stroke="#c9d0ee" stroke-width="6"/>`;
+const smil=(a)=>reduce?'':a;
+scene.innerHTML=`
+<defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1b8" stop-opacity=".6"/><stop offset="1" stop-color="#fff1b8" stop-opacity="0"/></linearGradient>
+<linearGradient id="camc" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc0ff" stop-opacity=".55"/><stop offset="1" stop-color="#9cc0ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="moon" cx=".4" cy=".4"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cfd8ff"/></radialGradient></defs>
+${stars}
+<circle cx="1080" cy="105" r="40" fill="url(#moon)"/><circle cx="1098" cy="93" r="36" fill="#1a429a" opacity=".55"/>
+<g transform="translate(86 0)">
+  <rect x="300" y="548" width="380" height="6" fill="#091c43"/>
+  <g>${smil('<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-232 0;-232 0;0 0" keyTimes="0;.3;.5;.78;1" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.5 0 .5 1;0 0 1 1;.5 0 .5 1"/>')}
+    <rect x="398" y="476" width="246" height="8" fill="#0a204f"/><rect x="398" y="540" width="246" height="8" fill="#0a204f"/>${bars}
+  </g>
+  <rect x="606" y="522" width="32" height="30" rx="4" fill="#f6f7ff"/><rect x="606" y="538" width="32" height="14" rx="4" fill="#c3cbf3"/><circle cx="630" cy="530" r="3" fill="#36e07a"/>
+  <rect x="644" y="462" width="16" height="98" fill="#091c43"/>
+  <rect x="646" y="446" width="12" height="14" rx="6" fill="#4d8dff" opacity=".25">${smil('<animate attributeName="opacity" values=".25;1;.25;1;.25" keyTimes="0;.3;.5;.78;1" calcMode="discrete" dur="13s" repeatCount="indefinite"/>')}</rect>
+  <rect x="150" y="462" width="234" height="98" fill="#112e6e"/><rect x="146" y="454" width="242" height="12" rx="3" fill="#091c43"/>
+  <path d="M150 470H384M150 500H384M150 530H384M210 466V500M290 466V500M250 500V530M330 500V530M190 530V560M290 530V560" stroke="#0c255b" stroke-width="3"/>
+  <rect x="368" y="446" width="20" height="114" fill="#091c43"/>
+</g>
+<g transform="translate(135 0)">
+  <path d="M650 560V350L815 245L980 350V560Z" fill="#eef1ff"/>
+  <path d="M815 245L980 350V560H900V330Z" fill="#c3cbf3" opacity=".6"/>
+  <rect x="672" y="262" width="30" height="62" fill="#091c43"/>
+  <path d="M625 362L815 228L1005 362L985 376L815 258L645 376Z" fill="#091c43"/>
+  <circle cx="815" cy="318" r="20" fill="#142e66"/><circle class="lit" style="--d:1.2s" cx="815" cy="318" r="20" fill="#ffd466"/><circle cx="815" cy="318" r="20" fill="none" stroke="#c9d0ee" stroke-width="6"/>
+  ${win(688,390,82,70)}${win(860,390,82,70)}
+  <rect x="783" y="450" width="64" height="110" rx="4" fill="#0c2864"/><circle cx="835" cy="508" r="4" fill="#ffd466"/>
+  <path class="cone" d="M775 446L700 560H950L870 446Z" fill="url(#cone)"/><rect x="805" y="434" width="20" height="12" rx="3" fill="#091c43"/><rect class="lit" style="--d:1.5s" x="809" y="444" width="12" height="4" fill="#fff3c4"/>
+  <rect x="800" y="406" width="30" height="20" rx="4" fill="#4d8dff"/><circle cx="824" cy="416" r="3.5" fill="#fff" class="blink"/>
+  <g transform="translate(965 352)"><g>${smil('<animateTransform attributeName="transform" type="rotate" values="-4;14;-4" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>')}
+    <path class="cone" d="M-46 -1L-330 150L-210 210Z" fill="url(#camc)"/>
+    <rect x="-44" y="-12" width="42" height="22" rx="6" fill="#f6f7ff"/><rect x="-44" y="-1" width="42" height="11" rx="5" fill="#c3cbf3"/><circle cx="-44" cy="-1" r="7" fill="#091c43"/><circle cx="-45" cy="-1" r="3" fill="#4d8dff" class="blink"/></g>
+    <rect x="-6" y="-6" width="14" height="12" fill="#091c43"/></g>
+</g>
+<path d="M1215 236C1175 250 1150 270 1128 300" stroke="#091c43" stroke-width="4" fill="none"/>
+<path class="pulse" d="M1215 236C1175 250 1150 270 1128 300" stroke="#9cc0ff" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+}
+const powerUp=()=>scene.classList.add('on');
+
+/* ---------- intro ---------- */
+const intro=$('#intro'),isvg=$('#isvg');let introT=[];let running=false;
+{
+const T=[['M-700 257H262',.3],['M-700 110H90L200 220H225L262 257',.45],['M-700 420H100L210 310H225L262 273V257',.6],['M1700 299H725',.3],['M1700 130H920L820 230H790L725 295V299',.45],['M1700 450H900L800 350H776L725 299',.6]];
+$('#traces').innerHTML=T.map(([d,t])=>`<g class="tr" style="--t:${t}s"><path class="g" pathLength="100" d="${d}"/><path class="c" pathLength="100" d="${d}"/></g>`).join('')+T.map(([d,t],i)=>`<g class="sp" style="--t:${t}s"><circle r="18" fill="#7f9bff" opacity=".35"/><circle r="6" fill="#fff"/><animateMotion id="mv${i}" dur="1.1s" begin="indefinite" fill="freeze" path="${d}"/></g>`).join('');
+}
+const buildWord=()=>{
+  const w=$('#words');let h='',k=0;
+  [['#wm1',378],['#wm2',422]].forEach(([sel,y])=>{const m=$(sel),txt=m.textContent;
+    try{for(let i=0;i<txt.length;i++){if(txt[i]===' ')continue;const p=m.getStartPositionOfChar(i);h+=`<text class="lt" x="${p.x.toFixed(1)}" y="${y}" style="--t:${(2.7+k++*.018+(i%3)*.04).toFixed(2)}s">${esc(txt[i])}</text>`}}
+    catch(e){h+=`<text class="lt" x="500" y="${y}" text-anchor="middle" style="--t:2.8s">${esc(txt)}</text>`}});
+  w.innerHTML=h;
+};
+const finish=()=>{introT.forEach(clearTimeout);introT=[];intro.className='';isvg.style.transform='';isvg.style.transformOrigin='';document.body.classList.remove('intro-on');document.body.style.overflow='';running=false;powerUp()};
+const fly=()=>{
+  const t=$('#iLogo').getBoundingClientRect(),h=$('.nav .brand img').getBoundingClientRect();
+  if(!t.width||!h.width){endIntro();return}
+  const sc=h.width/t.width,tx=h.left-t.left*sc,ty=h.top-t.top*sc;
+  intro.classList.add('fly');isvg.style.transformOrigin='0 0';isvg.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
+  introT.push(setTimeout(finish,780));
+};
+const endIntro=()=>{if(!running||intro.classList.contains('out'))return;introT.forEach(clearTimeout);introT=[];store.set('ohm-intro-v4',1);intro.classList.add('out');introT.push(setTimeout(finish,450))};
+const playIntro=async()=>{
+  if(running)return;running=true;
+  window.scrollTo(0,0);scene.classList.remove('on');
+  intro.className='on';document.body.classList.add('intro-on');document.body.style.overflow='hidden';
+  try{await Promise.race([document.fonts.load('800 30px Montserrat'),new Promise(r=>setTimeout(r,900))])}catch(e){}
+  isvg.setAttribute('viewBox',innerWidth/innerHeight<.8?'190 0 620 560':'0 0 1000 560');$('#intro .tag').setAttribute('font-size',innerWidth/innerHeight<.8?'17':'22');
+  buildWord();void intro.offsetWidth;intro.classList.add('go');
+  [.3,.45,.6,.3,.45,.6].forEach((t,i)=>introT.push(setTimeout(()=>{try{$('#mv'+i).beginElement()}catch(e){}},t*1000)));
+  introT.push(setTimeout(()=>{store.set('ohm-intro-v4',1);fly()},4500));
+};
+intro.addEventListener('click',endIntro);
+document.addEventListener('keydown',e=>{if(running&&(e.key==='Escape'||e.key===' '||e.key==='Enter')){e.preventDefault();endIntro()}});
+$('#replay').addEventListener('click',playIntro);
+if(!store.get('ohm-intro-v4')&&!reduce)playIntro();else setTimeout(powerUp,250);
+
+/* ---------- map ---------- */
+{
+const F=MAP.t['Foameix-Ornel'];
+const NB={'08':['Ardennes',-44,40,'start'],'51':['Marne',-44,232,'start'],'52':['Haute-Marne',-44,414,'start'],'54':['Meurthe-et-Moselle',284,226,'end'],'88':['Vosges',284,414,'end']};
+let s=11,rnd=()=>(s=s*16807%2147483647)/2147483647;
+let m=`<rect x="-50" y="-6" width="356" height="430" fill="#081739"/>`;
+m+=Object.entries(MAP.nb).filter(([k])=>NB[k]).map(([k,d])=>`<path d="${d}" fill="#0b1e47" stroke="#1f386e" stroke-width="1"/>`).join('');
+m+=`<path d="${MAP.dep}" fill="#14357e" stroke="#7d93ff" stroke-width="1.6" stroke-linejoin="round"/>`;
+m+=MAP.dots.map(([x,y])=>{const dist=Math.hypot(x-F[0],y-F[1]);return`<circle class="dot" cx="${x}" cy="${y}" r="1.7" opacity="${(rnd()*.5+.4).toFixed(2)}" style="--d:${(dist/220).toFixed(2)}s"/>`}).join('');
+m+=Object.values(NB).map(([n,x,y,a])=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="12" fill="#4067ba" stroke="#081739" stroke-width="3">${n}</text>`).join('');
+const towns=[['Verdun','end'],['Bar-le-Duc','start'],['Commercy','start'],['Saint-Mihiel','start'],['Stenay','end'],['Montmédy','start']];
+m+=towns.map(([n,a])=>{const[x,y]=MAP.t[n];return`<circle cx="${x}" cy="${y}" r="3.2" fill="#fff"/><text x="${x+(a==='end'?-7:7)}" y="${y+4}" text-anchor="${a}" font-size="13" font-weight="600" fill="#e6eaff" stroke="#14357e" stroke-width="3.5">${n}</text>`}).join('');
+m+=`<text x="${MAP.t['Bar-le-Duc'][0]+7}" y="${MAP.t['Bar-le-Duc'][1]+18}" font-size="11" fill="#b9c3ff" stroke="#14357e" stroke-width="3">préfecture</text>`;
+m+=`<circle class="ring" cx="${F[0]}" cy="${F[1]}" r="6"/><circle class="ring b" cx="${F[0]}" cy="${F[1]}" r="6"/><circle cx="${F[0]}" cy="${F[1]}" r="6.5" fill="#4d8dff" stroke="#fff" stroke-width="2"/>`;
+m+=`<path d="M${F[0]+8} ${F[1]-6}L${F[0]+22} ${F[1]-22}H${F[0]+30}" stroke="#9cc0ff" stroke-width="1.5" fill="none"/><text x="${F[0]+33}" y="${F[1]-26}" font-size="15" font-weight="700" fill="#fff" stroke="#081739" stroke-width="4">OHM Systèmes</text><text x="${F[0]+33}" y="${F[1]-11}" font-size="12" fill="#c9dbff" stroke="#081739" stroke-width="3.5">Foameix-Ornel</text>`;
+const km=323/111*20;
+m+=`<path d="M${280-km} 384V390H280V384" stroke="#b9c3ff" stroke-width="1.5" fill="none"/><text x="${280-km/2}" y="380" text-anchor="middle" font-size="11" fill="#b9c3ff" stroke="#081739" stroke-width="3">20 km</text>`;
+const map=$('#map');map.innerHTML=m;
+if(!reduce&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){map.classList.add('go');io.disconnect()}},{threshold:.35});io.observe(map)}
+}
+/* ---------- services ---------- */
+const IC={
+dep:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+inst:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8v3M12 8v3M16 8v3M8 15h8"/>',
+moto:'<path d="M3 20V8M21 20V8M3 10h18M3 17h18M7 10v7M11 10v7M15 10v7M19 10v7"/><circle cx="21" cy="5" r="1.5"/>',
+alarme:'<path d="M6 18v-6a6 6 0 0 1 12 0v6M4 18h16v3H4zM12 2v2M4.5 5l1.5 1.5M19.5 5L18 6.5"/>',
+video:'<path d="M3 8h12l3 3v3l-3 3H3z"/><path d="M18 11l3-2v6l-3-2M8 17v4M5 21h6"/>',
+inter:'<rect x="6" y="2" width="12" height="20" rx="2"/><rect x="9" y="5" width="6" height="5" rx="1"/><path d="M9 14h6M9 17h6"/>'};
+const SV={
+dep:{n:'Dépannage électrique',d:"Coupure, disjoncteur qui saute, prise qui chauffe : on trouve la cause et on remet en service, en sécurité.",x:['Recherche de panne et diagnostic','Remplacement de disjoncteur, prise ou interrupteur','Remise en sécurité après un incident']},
+inst:{n:'Installation et mise aux normes',d:"Une installation conforme à la norme NF C 15-100, de la simple prise à la maison entière.",x:['Tableau électrique neuf ou remplacé','Ajout de circuits, prises et éclairages',"Rénovation complète d'un logement"]},
+moto:{n:'Motorisation portail et volets',d:"Ouvrez le portail depuis la voiture et fermez les volets d'un seul geste.",x:['Portails battants et coulissants','Portes de garage','Volets roulants et commande centralisée']},
+alarme:{n:"Système d'alarme",d:"Une alarme dimensionnée pour votre maison ou votre local, que vous pilotez depuis le téléphone.",x:["Détecteurs d'ouverture et de mouvement",'Sirène intérieure et extérieure','Alertes et pilotage sur smartphone']},
+video:{n:'Vidéosurveillance',d:"Des caméras bien placées et bien réglées, que vous consultez où que vous soyez.",x:['Caméras intérieures et extérieures','Enregistreur et conservation des images','Consultation à distance sur téléphone']},
+inter:{n:"Interphonie et contrôle d'accès",d:"Vous savez qui sonne et qui entre, chez vous comme au bureau.",x:['Interphone et visiophone','Digicode et badges','Gâche ou ventouse électrique']}
+};
+const NEEDS=[...Object.entries(SV).map(([k,s])=>[k,s.n]),['autre','Autre demande']];
+const WHO=[['mai','Une maison ou un appartement'],['pro','Un local professionnel']];
+const URG=[['vite','Une panne, au plus vite'],['sem','Dans les prochaines semaines'],['etu','Un projet à étudier']];
+
+/* services grid */
+$('#svcGrid').innerHTML=Object.entries(SV).map(([k,s])=>`<article class="mod"><div class="top"><span class="brk" aria-hidden="true"><span class="lev"></span></span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg></span></div><h3>${s.n}</h3><p>${s.d}</p><ul>${s.x.map(i=>`<li>${i}</li>`).join('')}</ul><button type="button" data-svc="${k}">Demander un rendez-vous</button></article>`).join('');
+{const mods=[...document.querySelectorAll('.mod')];if(reduce||!('IntersectionObserver' in window))mods.forEach(m=>m.classList.add('on'));else{const io2=new IntersectionObserver(es=>{if(es[0].isIntersecting){mods.forEach((m,i)=>setTimeout(()=>m.classList.add('on'),180*i));io2.disconnect()}},{threshold:.25});io2.observe($('#svcGrid'))}}
+
+/* ---------- rdv ---------- */
+const draft=store.get('ohm-rdv2')||{};
+const chips=(name,type,items,sel)=>items.map(([val,label])=>`<label class="chip"><input type="${type}" name="${name}" value="${val}" ${sel.includes(val)?'checked':''}><span>${label}</span></label>`).join('');
+$('#needChips').innerHTML=chips('need','checkbox',NEEDS,draft.need||[]);
+$('#whoChips').innerHTML=chips('who','radio',WHO,[draft.who||'mai']);
+$('#urgChips').innerHTML=chips('urg','radio',URG,[draft.urg||'sem']);
+const msg=$('#fMsg');const FIDS=['fNom','fTel','fMail','fVille','fDate','fCren','fMsg'];
+FIDS.forEach(id=>{if(draft[id])$('#'+id).value=draft[id]});
+const val=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(i=>i.value);
+const keepDraft=()=>{const d={need:val('need'),who:val('who')[0],urg:val('urg')[0]};FIDS.forEach(id=>d[id]=$('#'+id).value);store.set('ohm-rdv2',d)};
+$('#rdvForm').addEventListener('input',keepDraft);$('#rdvForm').addEventListener('change',keepDraft);
+const goRdv=k=>{const c=document.querySelector(`input[name=need][value=${k}]`);if(c){c.checked=true;keepDraft()}$('#rdv').scrollIntoView({behavior:reduce?'auto':'smooth'});setTimeout(()=>{(c||$('#fNom')).focus({preventScroll:true})},reduce?0:700)};
+$('#svcGrid').addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(b)goRdv(b.dataset.svc)});
+let reqTxt='';
+const lab=(arr,v)=>(arr.find(x=>x[0]===v)||['',''])[1];
+$('#rdvForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const chk=[['fNom','eNom','Indiquez votre nom.',v=>v.trim().length>1],['fTel','eTel','Indiquez un numéro joignable.',v=>v.replace(/\D/g,'').length>=9],['fVille','eVille','Indiquez votre commune.',v=>v.trim().length>1]];
+  let ok=true;chk.forEach(([f,er,m,fn])=>{const good=fn($('#'+f).value);$('#'+er).textContent=good?'':m;if(!good&&ok){ok=false;$('#'+f).focus()}});
+  if(!ok)return;
+  const d=$('#fDate').value?new Date($('#fDate').value+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}):'dès que possible';
+  const needs=val('need').map(v=>lab(NEEDS,v)).join(', ')||'non précisé';
+  reqTxt=`Bonjour Mathieu,\n\nJe souhaite un rendez-vous.\n\nBesoin : ${needs}\nPour : ${lab(WHO,val('who')[0])}\nUrgence : ${lab(URG,val('urg')[0])}\n\nNom : ${$('#fNom').value.trim()}\nTéléphone : ${$('#fTel').value.trim()}\nEmail : ${$('#fMail').value.trim()||'non renseigné'}\nCommune : ${$('#fVille').value.trim()}\nDisponible à partir du : ${d}\nCréneau : ${$('#fCren').value}\n${msg.value.trim()?'\nProjet : '+msg.value.trim()+'\n':''}`;
+  $('#doneTxt').textContent=reqTxt;
+  $('#mailBtn').href='mailto:ohmsystemes@gmail.com?subject='+encodeURIComponent('Demande de rendez-vous, '+$('#fVille').value.trim())+'&body='+encodeURIComponent(reqTxt);
+  $('#done').hidden=false;$('#done').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
+});
+$('#copyBtn').addEventListener('click',async()=>{const b=$('#copyBtn');try{await navigator.clipboard.writeText(reqTxt);b.textContent='Copié'}catch(e){b.textContent='Copie impossible, sélectionnez le texte'}setTimeout(()=>b.textContent='Copier la demande',2500)});
+/* ---------- points de la scène ---------- */
+{
+const SP=[[950,404,'Alarme','alarme'],[1077,326,'Caméra','video'],[864,425,'Éclairage','inst'],[708,526,'Portail','moto'],[1150,275,'Dépannage','dep']];
+const box=$('#spots');
+box.innerHTML=SP.map(([x,y,l,k])=>`<button class="spot" type="button" data-svc="${k}" aria-label="${l} : demander un rendez-vous"><i></i><span>${l}</span></button>`).join('');
+const place=()=>{const h=$('.hero').getBoundingClientRect(),r=scene.getBoundingClientRect();const sc=Math.max(r.width/1200,r.height/560),ox=r.left-h.left+r.width-1200*sc,oy=r.top-h.top+r.height-560*sc;
+  [...box.children].forEach((b,i)=>{const x=ox+SP[i][0]*sc,y=oy+SP[i][1]*sc;b.style.left=x+'px';b.style.top=y+'px';b.hidden=x<r.left-h.left+10||x>r.right-h.left-60})};
+const ro2=new ResizeObserver(place);ro2.observe(scene);place();
+box.addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(b)goRdv(b.dataset.svc)});
+}
+/* ---------- navigation active ---------- */
+if('IntersectionObserver' in window){
+  const links=[...document.querySelectorAll('.nav nav a')];
+  const io3=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
+  ['accueil','services','methode','rdv','faq','zone'].forEach(id=>io3.observe($('#'+id)));
+}
+{const bg=$('#burger'),nv=$('#mainNav');bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});nv.addEventListener('click',e=>{if(e.target.closest('a')){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}})}
+const today=new Date();$('#fDate').min=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+}
+</script>
+</body>
+</html>

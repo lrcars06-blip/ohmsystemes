@@ -12,9 +12,9 @@
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"OHM Systèmes","founder":"Mathieu Vivenot","telephone":"+33695145098","email":"ohmsystemes@gmail.com","address":{"@type":"PostalAddress","streetAddress":"21 chemin entre deux villes","postalCode":"55400","addressLocality":"Foameix-Ornel","addressCountry":"FR"},"areaServed":{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":49.2387,"longitude":5.6077},"geoRadius":50000},"taxID":"89156323100028","vatID":"FR65891563231"}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* VOICE occasion : site d'artisan, direct, sérieux, chaleureux
    IDEA le tableau électrique : un courant qui trace le Ω, des modules qu'on enclenche, des bornes orange
@@ -220,7 +220,7 @@ footer a{color:#fff}
 footer .small{font-size:14px;opacity:.8;margin-top:8px}
 footer .legal{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;color:#b8c3dc}
 footer .legal summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
-footer .legal p{margin-top:10px;max-width:90ch}
+footer .legal p{max-width:none}footer .legal a{color:#dfe4ff}
 footer button{background:none;border:0;color:#fff;text-decoration:underline;font:15px Barlow,sans-serif;cursor:pointer;padding:10px 0}
 
 /* intro */
@@ -549,11 +549,7 @@ body.intro-on .nav .brand img{opacity:0}
     <div><button type="button" id="replay">Revoir l'intro</button></div>
   </div>
   <div class="wrap legal">
-    <details><summary>Mentions légales et données personnelles</summary>
-      <p><b>Éditeur :</b> E.I. Mathieu Vivenot (OHM Systèmes), entreprise individuelle, 21 chemin entre deux villes, 55400 Foameix-Ornel. SIRET 891 563 231 00028, TVA intracommunautaire FR65891563231. Téléphone 06 95 14 50 98, ohmsystemes@gmail.com. Directeur de la publication : Mathieu Vivenot.</p>
-      <p><b>Hébergement :</b> Vercel Inc., vercel.com.</p>
-      <p><b>Données personnelles :</b> les informations saisies dans le formulaire de rendez-vous servent uniquement à vous recontacter au sujet de votre demande. Elles ne sont ni revendues ni utilisées à des fins publicitaires. Vous pouvez demander leur consultation ou leur suppression en écrivant à ohmsystemes@gmail.com. Ce site ne dépose aucun cookie de suivi.</p>
-    </details>
+    <p>© 2026 OHM Systèmes, E.I. Mathieu Vivenot · <a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#donnees">Données personnelles</a> · Ce site ne dépose aucun cookie.</p>
   </div>
 </footer>
 

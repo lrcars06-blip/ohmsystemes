@@ -4,11 +4,14 @@ Site d'une page pour OHM Systèmes (E.I. Mathieu Vivenot), électricité, automa
 
 - `index.html` : toute la page (HTML, CSS et JS inline, aucune étape de build).
 - `img/` : logos dérivés du logo officiel et favicon.
-- `vercel.json` : configuration Vercel (site statique).
+- `mentions-legales.html` : mentions légales et données personnelles.
+- `fonts/` : Montserrat et Barlow auto-hébergées (OFL).
+- `.htaccess` : réglages Apache pour l'hébergement LWS (HTTPS, cache).
+- `vercel.json` : configuration Vercel (copie de prévisualisation).
 
 ## Déploiement
 
-Projet statique : sur Vercel, importer le dépôt sans framework ni commande de build ; le dossier de sortie est la racine.
+Production : hébergement LWS, copier le contenu du dépôt à la racine du site (dossier `htdocs` ou `www`). Prévisualisation : Vercel, branche main, sans build.
 
 ## À brancher plus tard
 

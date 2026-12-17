@@ -21,4 +21,16 @@ AddType video/mp4 .mp4
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+  # Anciennes adresses WordPress (/contact/, /?page_id=..., /wp-...) : renvoi vers l'accueil
+  RewriteCond %{QUERY_STRING} (^|&)(p|page_id|s)= [NC]
+  RewriteRule ^$ /? [L,R=301]
+  RewriteCond %{REQUEST_URI} !^/_ancien-site-
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ / [L,R=301]
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
 </IfModule>
